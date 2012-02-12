@@ -6,6 +6,6 @@
 * [[General option handling rule]]
 * [[DSP options for convenience]]
 * [[Matrix mixer]]
-* [[Multichannel handling]]
+* [[Multichannel  handling]]
 * [[Chapters]]
 * [[Specifying generated output filenames from cuesheet]]
