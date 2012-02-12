@@ -1,4 +1,3 @@
-<h2>Multichannel encoding</h2>
 <p>qaac doesn't support channel layout not in the following (when channel mask is not present or specified, one of the layouts indicated by asterisk is assumed):</p>
 <table border="1">
 <tbody>
