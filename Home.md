@@ -1,3 +1,5 @@
+## qaac usage
+
 * [[Installation]]
 * [[Examples]]
 * [[Encoder configuration]]
