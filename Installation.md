@@ -1,4 +1,3 @@
-<h2>Installation</h2>
 <p>First of all, qaac is a 32bit Windows console application, and depends on Apple Application Support. Apple Application Support is not shipped as an independent package, but included in Apple products such as iTunes, QuickTime, or Safari. You need a version at least included in iTunes 10.5  or later. Usually, the latest one is recommended.</p>
 <p>To install qaac, just extract the archive qaac_x.xx.zip, and put qaac.exe and other DLLs in x86 directory to where you like. </p>
 <p>libsoxrate.dll in the archive is optional, and you can run qaac without it. However, some features of qaac such as resampling or lowpass filter require it. Therefore, I recommend you to copy it to the same place, too.</p>
