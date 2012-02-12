@@ -1,6 +1,7 @@
 <p>By default, qaac produces ISO media(MP4) outputs for AAC and ALAC. Output filename is automatically chosen with file extension "m4a", but you can specify the filename with -o option, when you encode single file at a time.</p>
-<p>When you encode with AAC(LC/HE), you can use --adts option to produce ADTS AAC file instead of m4a. Also, when you use --adts option, you can stream output to stdout. In this case, specify "-o -" to stream to stdout. You should keep in mind that qaac doesn't write tags at all for ADTS, therefore gap-less playback is impossible. So, you should choose default m4a output for ordinary purpose.</p>
-<p>For wave output/decoding mode (-D), WAV file is created. stdout streaming is also usable here.</p>
+<p>When you encode with AAC(LC/HE), you can optionally use --adts, to produce ADTS AAC file instead of m4a. You should keep in mind that qaac doesn't write tags at all for ADTS, therefore gap-less playback is impossible. Therefore, you should choose default m4a output for ordinary purpose. However, ADTS can be streamed. That is, you can specify "-" as output filename (meaning stdout), and chain to pipeline.</p>
+<p>As for WAV output/decoding mode (-D), WAV file is created. stdout streaming is also usable here.</p>
+<p>For streaming supported formats (ADTS and WAV), You can specify named pipe as output filename. If a filename starting with "\\.\pipe\" is specified, qaac creates a named pipe, and wait for connection (encoding doesn't start until then).</p>
 <p>When encoding to m4a, you can optionally specify "--no-optimize" option. Without --no-optimize, qaac works like the following:</p>
 <pre>foo.wav -----&gt; temporary file ------&gt; foo.m4a<br>        encode             optimize<br></pre>
 <p>With --no-optimize specified, qaac directly writes to foo.m4a, and skips the "optimize" phase. So, it should be faster.</p>
