@@ -1,5 +1,5 @@
 <h2>Multichannel encoding</h2>
-<p>qaac doesn't support channel layout not in the following (when channel mask is not present or specified, one of the layouts indicated by asterisk is used):</p>
+<p>qaac doesn't support channel layout not in the following (when channel mask is not present or specified, one of the layouts indicated by asterisk is assumed):</p>
 <table border="1">
 <tbody>
 <tr>
@@ -27,8 +27,8 @@
 </td>
 </tr>
 <tr bgcolor="pink">
-<td>4ch</td>
-<td>FL FR BL BR *</td>
+<td>4ch *</td>
+<td>FL FR BL BR</td>
 <td>L R Ls Rs
 </td>
 </tr>
@@ -39,8 +39,8 @@
 </td>
 </tr>
 <tr bgcolor="pink">
-<td>5ch</td>
-<td>FL FR FC BL BR *</td>
+<td>5ch *</td>
+<td>FL FR FC BL BR</td>
 <td>C L R Ls Rs
 </td>
 </tr>
@@ -51,8 +51,8 @@
 </td>
 </tr>
 <tr bgcolor="pink">
-<td>5.1ch</td>
-<td>FL FR FC LFE BL BR *</td>
+<td>5.1ch *</td>
+<td>FL FR FC LFE BL BR</td>
 <td>C L R Ls Rs Lfe
 </td>
 </tr>
@@ -75,8 +75,8 @@
 </td>
 </tr>
 <tr bgcolor="pink">
-<td>6.1ch</td>
-<td>FL FR FC LFE BL BR BC *</td>
+<td>6.1ch *</td>
+<td>FL FR FC LFE BL BR BC</td>
 <td>C L R Ls Rs Cs Lfe
 </td>
 </tr>
@@ -105,8 +105,8 @@
 </td>
 </tr>
 <tr bgcolor="pink">
-<td>7.1ch</td>
-<td>FL FR FC LFE BL BR SL SR *</td>
+<td>7.1ch *</td>
+<td>FL FR FC LFE BL BR SL SR</td>
 <td>C Lc Rc L R Ls Rs Lfe<br>
 </td>
 </tr>
