@@ -22,6 +22,14 @@
 <p>Here, - is used instead of input filename, and let qaac read from stdin, instread of ordinary file.</p>
 <p>Of course, this example is nonsense -- qaac is capable of reading FLAC files directly.</p>
 
+<h3>Using named pipe</h3>
+<p>At first, execute something like the following in one command prompt window.</p>
+<pre>qaac --adts -o \\.\pipe\foo.aac foo.wav</pre>
+<p>Secondly, execute something like the following in another command prompt window.</p>
+<pre>x264 --audiofile \\.\pipe\foo.aac --acodec copy -o bar.mp4 video.avs </pre>
+<p>In this example, qaac will create named pipe <tt>\\.\pipe\foo.aac</tt>, and wait for connection When second command line is executed, qaac starts encoding and feed to the named pipe. Second command line tells x264 (with audio support built-in) to read audiofile from <tt>\\.\pipe\foo.aac</tt>, and just mux it without encoding.</p>
+<p>You can use arbitrary name for named pipe, but it must begin with "\\.\pipe\". Slashes (instead of back slashes) are usable to, and might be handy if you are working in cygwin shell.</p>
+
 <h3>Encoding Raw PCM</h3>
 <pre>qaac -R --raw-channels=6 --raw-rate=48000 --raw-format=S16B foo.pcm</pre>
 <p>You must specify sample spec like this.</p>
