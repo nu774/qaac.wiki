@@ -1,4 +1,4 @@
-## qaac usage
+## qaac documantation
 
 * [[Installation]]
 * [[Examples]]
@@ -11,3 +11,7 @@
 * [[Multichannel  handling]]
 * [[Chapters]]
 * [[Specifying generated output filenames from cuesheet]]
+
+## refalac documentation
+
+* [[refalac usage]]
