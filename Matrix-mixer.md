@@ -1,12 +1,12 @@
 <p>You can play with fully customizable matrix mixer either by --matrix-preset or --matrix-file option. In both cases, you have to prepare a text file containing matrix spec.</p>
 <p>You can directly pass path name of the matrix file with --matrix-file. On the other hand, --matrix-preset searches the file from pre-defined directories. As the option name implies, this is designed so that you can create your own preset files, and specify with their names.</p>
-<p>"--matrix-preset=foo" searches the following files, in the following order.</p>
+<p><tt>"--matrix-preset=foo"</tt> searches the following files, in the following order.</p>
 <ol>
-<li>%HOME%\.qaac\matrix\foo.txt  (%HOME% is environment variable. Be careful a dot before qaac)
+<li><tt>%HOME%\.qaac\matrix\foo.txt</tt>  (%HOME% is environment variable. Be careful a dot before qaac)
 </li>
-<li>%APPDATA%\qaac\matrix\foo.txt (%APPDATA% is Application Data directory for the login user. Be careful a dot is not here)
+<li><tt>%APPDATA%\qaac\matrix\foo.txt</tt> (%APPDATA% is Application Data directory for the login user. Be careful a dot is not here)
 </li>
-<li>(path to qaac directory)\matrix\foo.txt
+<li><tt>(path to qaac directory)\matrix\foo.txt</tt>
 </li>
 </ol>
 <p>The file format is very simple, and is like the following:</p>
@@ -18,7 +18,8 @@
 <pre>L = 1 * L + 0 * R + 0.7071 * C
 R = 0 * L + 1 * R + 0.7071 * C
 </pre>
-<p>Actually, each element in the matrix will be automatically "normalized" to prevent clipping. However, you are usually encouraged to use --normalize anyway, when you do remixing.</p>
+<p>Actually, each coefficient in the matrix will be automatically "normalized" to prevent clipping. That is, they are scaled so that sum of coefficients corresponding to each output channel will be 1.</p>
+<p>However, you are usually encouraged to use --normalize or --gain anyway, when you do remixing.</p>
 <p>The following is one more example.</p>
 <pre>1 0 0.7071 0 -0.87178j -0.4899j
 0 1 0.7071 0 0.4899j 0.87189j
