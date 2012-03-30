@@ -7,6 +7,7 @@
 * [[About output format]]
 * [[General option handling rule]]
 * [[DSP options for convenience]]
+* [[Sample rate conversion]]
 * [[Matrix mixer]]
 * [[Multichannel  handling]]
 * [[Chapters]]
