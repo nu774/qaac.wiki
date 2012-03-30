@@ -1,8 +1,8 @@
 <p>qaac supports the following DSP options.</p>
 <ul>
-<li>Sample rate conversion (--rate)
-</li>
 <li>Lowpass filter (--lowpass)
+</li>
+<li>Sample rate conversion (--rate)
 </li>
 <li>Normalizing (-N)
 </li>
