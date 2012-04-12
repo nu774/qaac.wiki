@@ -5,7 +5,7 @@
 </ul>
 <p>By default, qaac works as if <tt>--rate=keep</tt> specified. <tt>--rate keep</tt> tries to keep the same sampling rate as source.</p>
 <p>On the other hand, <tt>--rate auto</tt> lets encoder choose the optimal sampling rate. This changes the behavior when the target bitrate is low, and <tt>--rate auto</tt> also allow you to specify lower bitrate than for <tt>--rate keep</tt>.</p>
-<p>qaac choose SoX rate converter of libsoxrate by default. If libsoxrate is not installed, or if you specify <tt>--native-resampler</tt>, qaac uses CoreAudio sample rate converter.</p>
+<p>qaac chooses SoX rate converter of libsoxrate by default. If libsoxrate is not installed, or if you specify <tt>--native-resampler</tt>, qaac uses CoreAudio sample rate converter.</p>
 <p><tt>--native-resampler</tt> can take optional arguments to control sample rate converter complexity and quality. Without optional arguments, codec default sample rate converter is used. If arguments specified, qaac will use dedicated, configurable AudioConverter for sample rate conversion. Unlike other options, <tt>--native-resampler</tt> and arguments are delimed by a '=', and you cannot use a whitespace here. Complexity is one of line,norm,bats. Quality is an integer between 0 and 127. Complexity and  quality must be delimited by a ',' (comma).</p>
 <h3>Sample rate converter complexity</h3>
 <table>
