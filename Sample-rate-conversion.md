@@ -1,6 +1,6 @@
 <p>Sample rate conversion is done on the following cases:</p>
 <ul>
-<li>You specified --rate with explicit sampling rate (in Hz) specified. (--rate 44100 or something)
+<li>You specified --rate with explicit sampling rate (in Hz). (--rate 44100 or something)
 <li>You are encoding to AAC and source rate is not allowed by spec, or encoder has decided to downsampling.
 </ul>
 <p>By default, qaac works as if <tt>--rate=keep</tt> specified. <tt>--rate keep</tt> tries to keep the same sampling rate as source.</p>
