@@ -1,6 +1,7 @@
 ## qaac documantation
 
 * [[Installation]]
+* [[Command Line Options]]
 * [[Examples]]
 * [[Encoder configuration]]
 * [[About input format]]
