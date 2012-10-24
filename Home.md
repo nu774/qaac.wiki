@@ -11,6 +11,7 @@
 * [[Sample rate conversion]]
 * [[Matrix mixer]]
 * [[Multichannel  handling]]
+* [[Tagging options]]
 * [[Chapters]]
 * [[Specifying generated output filenames from cuesheet]]
 
