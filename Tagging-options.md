@@ -1,0 +1,11 @@
+<p>Most of the tagging options such as --title or --artist would be self explanatory. However, qaac has two generic tagging options: --tag and --long-tag. These are powerful, generic but error prune. So, if you want to put just artist tag, use --artist.<p>
+<h2>--tag option</h2>
+<pre>--tag &lt;fcc&gt;:&lt;value&gt;</pre>
+<p>writes iTunes defined tag specified by four-char-code. For details of four-char-code, read <a href="http://code.google.com/p/mp4v2/wiki/iTunesMetadata">mp4v2 document</a>. For example, the following:</p>
+<pre>--tag "soar:suzanne vega"</pre>
+<p>will put "Sort Artist" tag.</p>
+<p>Some tags such as stik or sfID have value of ID numbers. You can set these tags by explicitly giving the number, or corresponding string name. In the case of sfID (country code of iTMS), you can use country name or ISO 3166-1 alpha-3 Code described on the mp4v2 document.</p>
+<p>Finally, for some tag which starts with U+00A9 (copyright sign), you can skip first copyright sign and enter 3 chars as <i>fcc</i>.</p>
+<h2>--long-tag option</h2>
+<pre>--long-tag &lt;name&gt;:&lt;value&gt;</pre>
+<p>can be used for arbitrary custom tag.</p>
