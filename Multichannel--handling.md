@@ -120,10 +120,11 @@
 
 <p>Some notes:</p>
 <ul>
+<li>3ch AAC was supported from CoreAudioToolbox.dll version 7.9.8.1.
 <li>4ch(C L R Cs), 5ch, 6ch, 6.1ch, 7ch, 8ch are not supported by HE encoder. In other words, only 4ch(quad), 5.1ch, 7.1ch are supported.
 </li>
-<li>ALAC supports 3ch, 4ch(C L R Cs), 5ch, 5.1ch, 6.1ch, 7.1ch. However, more than 2ch is never recommended.</li>
-<li>Layouts used by QuickTime and Microsoft WAV have some inpedance mismatch. If you open MS WAV file with QuickTime player, you will find the mapping is like SL/SR -&gt; Lsd/Rsd, and BL/BR -&gt; Ls/Rs.<br>
+<li>ALAC supports 3ch, 4ch(C L R Cs), 5ch, 5.1ch, 6.1ch, 7.1ch. However, more than 2ch is not recommended for compatibility.</li>
+<li>Layouts used by QuickTime and Microsoft WAV have some impedance mismatch. If you open MS WAV file with QuickTime player, you will find the mapping is like SL/SR -&gt; Lsd/Rsd, and BL/BR -&gt; Ls/Rs.<br>
 However, by QuickTime Lsd/Rsd are completely ignored and muted. Probably this is QuickTime's bug... possibly correct mapping will be SL/SL-&gt;Ls/Rs and BL/BR-&gt;Rls/Rrs.
 <p>As for qaac, when both of side/back channels are in use, this mapping is adopted. Otherwise, side/back are not distinguished and just mapped into Ls/Rs (surround).
 </p>
