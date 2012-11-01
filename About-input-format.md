@@ -11,7 +11,7 @@
 </ol>
 <p>In the latter case, what is written as chunk length varies with  feeder's implementations. For example, foobar2000 puts value 0xffffffff (largest 32bit  unsigned integer).</p>
 <p>When reported number is bigger than actual length, qaac just stop reading where the actual data ends, with no error. This is what you want, and therefore, if the reported length is bigger than actual length, it does no harm. However, if it is smaller, it will cause problem... Encoding stops in the middle of the actual data.</p>
-<p>For example, for ordinary CDDA format, when data chunk length is 0xffffffff, it will be about 405 minutes long. This is long enough for usual case.</p>
+<p>For example, for ordinary redbook format, when data chunk length is 0xffffffff, it will be about 405 minutes long. This is long enough for usual case.</p>
 <p>However, for 5.1ch 24bit 48k source, it will be only 82 minutes long. In this case, you had better think about using --ignorelength option.</p>
 <h2>Handling of multiple input, or cuesheet</h2>
 <p>You can feed multiple input to qaac. Standard wildcards are usable (* and ?). However, you have to be careful. Same options such as encoder settings and tagging options are applied to <b>all</b> input files.</p>
