@@ -7,7 +7,7 @@
 <p>With --no-optimize specified, qaac directly writes to foo.m4a, and skips the "optimize" phase. So, it should be faster.</p>
 <p>Then, what is "optimize"?</p>
 <p>With --no-optimize, the output will be arranged in order like ftyp -&gt; mdat -&gt; moov.</p>
-<p>"mdat" is the box containing actual audio data, and "moov" contains metadata about contents(You can think of this as "header"). Therefore, moov is preferable to be arranged before mdat. Some hardware player might refuse moov after mdat.</p>
+<p>"mdat" is the box containing actual audio data, and "moov" contains various metadata about contents(You can think of this as "header"). Therefore, moov is preferable to be arranged before mdat. Some hardware player might refuse moov after mdat.</p>
 <p>Therefore, qaac rearrange the order to ftyp -&gt; moov -&gt; mdat by default. This is what is done in optimize phase above.</p>
 <p>When you run qaac from some front-end like foobar2000, or always edit metadata or something after encoding, they will also touch MP4 container, so you might not need this optimization by qaac.</p>
 <p>If you are curious about this, you can see the MP4 structure with tools like mp4box. You can use the following command line:</p>
