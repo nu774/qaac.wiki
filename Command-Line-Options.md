@@ -1,4 +1,5 @@
 <pre>
+qaac 2.00
 Usage: qaac [options] infiles....
 
 "-" as infile means stdin.
@@ -18,20 +19,21 @@ Main options:
 -q, --quality &lt;n&gt;&nbsp; &nbsp; &nbsp; AAC encoding Quality [0-2]
 --adts&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;ADTS output (AAC only)
 -A, --alac&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;ALAC encoding mode
---check&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Show library versions and exit
+-d &lt;dirname&gt;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Output directory. Default is current working dir.
+--check&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Show library versions and exit.
 -D, --decode&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Wave output mode.
---no-optimize&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Don't optimize MP4 container file after encoding
--b, --bits-per-sample &lt;n&gt;
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Bits per sample of output (for WAV/ALAC) [16/24]
 -r, --rate &lt;keep|auto|n&gt;
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;keep: output sampling rate will be same as input
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;if possible.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;auto: output sampling rate will be automatically
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;chosen by encoder.
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;n: desired output sampling rate in Hz
---lowpass &lt;number&gt;&nbsp; &nbsp; &nbsp;Specify lowpass filter cut-off frequency in Hz
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;n: desired output sampling rate in Hz.
+--lowpass &lt;number&gt;&nbsp; &nbsp; &nbsp;Specify lowpass filter cut-off frequency in Hz.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Use this when you want lower cut-off than
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Apple default.
+-b, --bits-per-sample &lt;n&gt;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Bits per sample of output (for WAV/ALAC only)
+--no-dither&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Turn off dither when quantizing to lower bit depth.
 --gain &lt;f&gt;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Adjust gain by f dB.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Use negative value to decrese gain, when you want to
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;avoid clipping introduced by DSP.
@@ -49,24 +51,23 @@ Main options:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;For N-ch input, you take numbers 1,2..N, and
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;arrange them with comma-seperated, to the order
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;you want.
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;For example, "--chanmap 2,1" swaps left and right
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;For example, "--chanmap 2,1" swaps L and R.
 --chanmask &lt;n&gt;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Force specified value as input channel mask(bitmap).
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;If --chanmask 0 is specified, qaac treats it as if
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;no channel mask is present in the source, and pick
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;default layout.
--d &lt;dirname&gt;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Output directory. Default is current working dir
+--no-optimize&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Don't optimize MP4 container file after encoding.
 --tmpdir &lt;dirname&gt;&nbsp; &nbsp; &nbsp;Temporary directory. Default is %TMP%
--s, --silent&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Suppress console messages
---verbose&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; More verbose console messages
--i, --ignorelength&nbsp; &nbsp; &nbsp;Assume WAV input and ignore the data chunk length
--R, --raw&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Raw PCM input
---threading&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Enable multi-threading
--n, --nice&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Give lower process priority
+-s, --silent&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Suppress console messages.
+--verbose&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; More verbose console messages.
+-i, --ignorelength&nbsp; &nbsp; &nbsp;Assume WAV input and ignore the data chunk length.
+--threading&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Enable multi-threading.
+-n, --nice&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Give lower process priority.
 --text-codepage &lt;n&gt;&nbsp; &nbsp; Specify text code page of cuesheet/chapter/lyrics.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1252 for Latin-1, 65001 for UTF-8.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Use this when automatic encoding detection fails.
--S, --stat&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Save bitrate statistics into file
---log &lt;filename&gt;&nbsp; &nbsp; &nbsp; &nbsp;Output message to file
+-S, --stat&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Save bitrate statistics into file.
+--log &lt;filename&gt;&nbsp; &nbsp; &nbsp; &nbsp;Output message to file.
 
 Option for single output file:
 -o &lt;filename&gt;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Output filename
@@ -74,18 +75,19 @@ Option for single output file:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Requires output filename (with -o)
 
 Option for cue sheet input:
---concat-cuesheet&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Output single file rather than splitting by tracks
---fname-format &lt;string&gt;&nbsp; &nbsp;Format string for output filename
+--fname-format &lt;string&gt;&nbsp; &nbsp;Format string for output filename.
 
 Options for Raw PCM input only:
---raw-channels &lt;n&gt;&nbsp; &nbsp; &nbsp;Number of channels, default 2
---raw-rate&nbsp; &nbsp; &nbsp;&lt;n&gt;&nbsp; &nbsp; &nbsp;Sample rate, default 44100
---raw-format&nbsp; &nbsp;&lt;str&gt;&nbsp; &nbsp;Sample format, default S16L
+-R, --raw&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Raw PCM input.
+--raw-channels &lt;n&gt;&nbsp; &nbsp; &nbsp;Number of channels, default 2.
+--raw-rate&nbsp; &nbsp; &nbsp;&lt;n&gt;&nbsp; &nbsp; &nbsp;Sample rate, default 44100.
+--raw-format&nbsp; &nbsp;&lt;str&gt;&nbsp; &nbsp;Sample format, default S16L.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Sample format spec:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1st char: S(igned) | U(nsigned) | F(loat)
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;2nd part: Bitwidth
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Last part: L(ittle Endian) | B(ig Endian)
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Cases are ignored. u8b is OK.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Last part can be omitted, L is assumed by default.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Cases are ignored. u16b is OK.
 
 Options for CoreAudio sample rate converter:
 --native-resampler[=line|norm|bats,n]
