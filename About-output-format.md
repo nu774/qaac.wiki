@@ -4,6 +4,7 @@
 <p>When encoding to m4a, you can optionally specify "--no-optimize" option. By default (without --no-optimize), qaac works like the following:</p>
 <pre>foo.wav -----&gt; temporary file ------&gt; foo.m4a<br>        encode             optimize<br></pre>
 <p>This "optimization" does the same as "Optimize MP4 layout" of foobar2000 context menu command. It re-layout the MP4 container.</p>
+<h3>Output bit depth</h3>
 <p>In case of ALAC or WAV, you can optionally use -b to specify output bit depth. Usually, output bitdepth is  same as input. However, when some of DSP filter is applied, internal format can be converted into floating point. In this case, 32bit float WAV file is written if you don't specify -b.<p>
 <p>On the other hand, on ALAC encoding mode, internal format will be automatically re-quantized to integer again before encdoing.</p>
 <p>For ALAC encoding, 16bit, 20bit, 24bit, and 32bit is available. For WAV output, you can specify arbitrary value between 2 and 32. On WAV case, -b32 means floating point format.</p>
