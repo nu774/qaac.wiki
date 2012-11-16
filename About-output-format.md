@@ -1,5 +1,5 @@
 <p>By default, qaac produces m4a for AAC and ALAC. If you don't specify output filename by -o, output filename is automatically generated from input filename.</p>
-<p>When you are encoding into AAC, you can optionally specify --adts to create ADTS output. ADTS is not a convenient format for storing songs since it cannot store tags and seeking is inefficient. However, it is a streamable format, and you can output to stdout in case of ADTS.</p>
+<p>When you are encoding into AAC, you can optionally specify --adts to create ADTS file instead of m4a. ADTS is not a convenient format for storing songs since it cannot store tags and seeking is inefficient. However, it is a streamable format, and you can output to stdout in case of ADTS.</p>
 <p>When you specify decoding mode with -D, WAV file is created. stdout is also usable for WAV output.</p>
 <p>When encoding to m4a, you can optionally specify "--no-optimize" option. By default (without --no-optimize), qaac works like the following:</p>
 <pre>foo.wav -----&gt; temporary file ------&gt; foo.m4a<br>        encode             optimize<br></pre>
