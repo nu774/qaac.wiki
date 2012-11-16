@@ -1,14 +1,9 @@
-<p>By default, qaac produces ISO media(MP4) outputs for AAC and ALAC. Output filename is automatically chosen with file extension "m4a", but you can specify the filename with -o option, when you encode single file at a time.</p>
-<p>When you encode with AAC(LC/HE), you can optionally use --adts, to produce ADTS AAC file instead of m4a. You should keep in mind that qaac doesn't write tags at all for ADTS, therefore gap-less playback is impossible. Therefore, you should choose default m4a output for ordinary purpose. However, ADTS can be streamed. That is, you can specify "-" as output filename (meaning stdout), and chain to pipeline.</p>
-<p>As for WAV output/decoding mode (-D), WAV file is created. stdout streaming is also usable here.</p>
-<p>For streaming supported formats (ADTS and WAV), You can specify named pipe as output filename. If a filename starting with "\\.\pipe\" is specified, qaac creates a named pipe, and wait for connection (encoding doesn't start until then).</p>
-<p>When encoding to m4a, you can optionally specify "--no-optimize" option. Without --no-optimize, qaac works like the following:</p>
+<p>By default, qaac produces m4a for AAC and ALAC. If you don't specify output filename by -o, output filename is automatically generated from input filename.</p>
+<p>When you are encoding into AAC, you can optionally specify --adts to create ADTS output. ADTS is not a convenient format for storing songs since cannot store tags and efficient seeking is not impossible. However, it is a streamable format, and you can output to stdout in case of ADTS.</p>
+<p>When you specify decoding mode with -D, WAV file is created. stdout is also usable for WAV output.</p>
+<p>When encoding to m4a, you can optionally specify "--no-optimize" option. By default (without --no-optimize), qaac works like the following:</p>
 <pre>foo.wav -----&gt; temporary file ------&gt; foo.m4a<br>        encode             optimize<br></pre>
-<p>With --no-optimize specified, qaac directly writes to foo.m4a, and skips the "optimize" phase. So, it should be faster.</p>
-<p>Then, what is "optimize"?</p>
-<p>With --no-optimize, the output will be arranged in order like ftyp -&gt; mdat -&gt; moov.</p>
-<p>"mdat" is the box containing actual audio data, and "moov" contains various metadata about contents(You can think of this as "header"). Therefore, moov is preferable to be arranged before mdat. Some hardware player might refuse moov after mdat.</p>
-<p>Therefore, qaac rearrange the order to ftyp -&gt; moov -&gt; mdat by default. This is what is done in optimize phase above.</p>
-<p>When you run qaac from some front-end like foobar2000, or always edit metadata or something after encoding, they will also touch MP4 container, so you might not need this optimization by qaac.</p>
-<p>If you are curious about this, you can see the MP4 structure with tools like mp4box. You can use the following command line:</p>
-<pre>mp4box -std -diso foo.m4a &gt; result.txt</pre>
+<p>This "optimization" does the same as "Optimize MP4 layout" of foobar2000 context menu command. It re-layout the MP4 container.</p>
+<p>In case of ALAC or WAV, you can optionally use -b to specify output bit depth. Usually, output bitdepth is  same as input. However, when some of DSP filter is applied, internal format can be converted into floating point. In this case, 32bit float WAV file is written if you don't specify -b.<p>
+<p>On the other hand, on ALAC encoding mode, internal format will be automatically re-quantized to integer again before encdoing.</p>
+<p>For ALAC encoding, 16bit, 20bit, 24bit, and 32bit is available. For WAV output, you can specify arbitrary value bitween 2 and 32 with -b. On WAV case, -b32 means floating point format.</p>
