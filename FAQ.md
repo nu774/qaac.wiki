@@ -19,7 +19,7 @@
 <p>In case you have installed MSVC runtime in your system, you don't need these DLLs.</p>
 
 <h2><a name="q3">How should I setup -b (bits per sample) option?</a></h2>
-<p>If you are encoding to AAC, there's no concept of "bits per sample" in the same sense as of PCM audio. Therefore, you don't need it (you can use it, but it's simply ignored).</p>
+<p>If you are encoding to AAC, there's no such concept of "bits per sample" in the same sense of PCM audio. Therefore, you don't need it (you can use it, but it's simply ignored).</p>
 <p>If you are encoding to ALAC losslessly, just don't touch it. Otherwise, use it only when you actually want to <b>change</b> output bit depth. It's an option to <b>change</b> output bit depth. If you don't touch it (and don't apply any DSP), output bit depth will be the same as of input. If you apply some DSP such as sample rate conversion or lowpass filter, internal sample format is converted to float. Therefore, you might want to use -b to get 16 or 24bit result.</p>
 
 <h2><a name="q4">How should I setup --rate option?</a></h2>
