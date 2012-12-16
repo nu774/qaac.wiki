@@ -1,5 +1,6 @@
 ## qaac documantation
 
+* [[FAQ]]
 * [[Installation]]
 * [[Command Line Options]]
 * [[Examples]]
