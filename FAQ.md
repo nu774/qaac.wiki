@@ -13,9 +13,9 @@
 <p>Since qaac can handle multiple input files, output.m4a is also taken as input file and it fails (since it doesn't exist).</p>
 
 <h2><a name="q2">What are these x86 and x64 folders? How should I install them?</a></h2>
-<p>Binaries (dll and exe) inside of x86 are 32bit binaries, and available on both 32bit/64bit OS.</p>
-<p>Binaries inside of x64 are 64bit binaries, and available on 64bit OS only.</p>
-<p>64bit exe can only load 64bit dll, and vice versa. Be careful MSVC runtime dll(msvcr100.dll and msvcp100.dll) share the same name between 32bit and 64bit version. 32bit version (inside of x86) is required by qaac.exe and refalac.exe. 64bit version is required by refalac64.exe. Therefore, you cannot place all of them to the same place.</p>
+<p>Binaries (dll and exe) inside of x86 are 32bit binaries, and available on both 32bit / 64bit OS.</p>
+<p>Binaries inside of x64 are 64bit binaries, and available only on 64bit only.</p>
+<p>Generally speaking, 64bit exe can only load 64bit dll, and vice versa. Be careful MSVC runtime dll(msvcr100.dll and msvcp100.dll) share the same name between 32bit and 64bit version. 32bit version (inside of x86) is required by qaac.exe and refalac.exe. 64bit version is required by refalac64.exe. Therefore, you cannot place all of them to the same place.</p>
 <p>In case you have installed MSVC runtime in your system, you don't need these DLLs.</p>
 
 <h2><a name="q3">How should I setup -b (bits per sample) option?</a></h2>
