@@ -23,4 +23,4 @@
 <p>If you are encoding to ALAC losslessly, just don't touch it. Otherwise, use it only when you actually want to <b>change</b> output bit depth. It's an option to <b>change</b> output bit depth. If you don't touch it (and don't apply any DSP), output bit depth will be the same as input. If you apply some DSP such as sample rate conversion or lowpass filter, internal sample format is converted to float. Therefore, you might want to use -b to get 16 or 24bit result.</p>
 
 <h2><a name="q4">How should I setup --rate option?</a></h2>
-<p>Usually you don't need it. This is an option to <b>change</b> sampling rate, so use it only when you actually want to do sampling rate conversion. If you are encoding to AAC, lower sampling rate (or --rate auto) allows you to use more lower bitrate setting.</p>
+<p>Usually you don't need it. This is an option to <b>change</b> sample rate, so use it only when you actually want to do sample rate conversion. If you are encoding to AAC, lower sampling rate (or --rate auto) allows you to use more lower bitrate setting.</p>
