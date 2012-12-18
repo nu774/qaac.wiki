@@ -14,7 +14,7 @@
 * [[Multichannel  handling]]
 * [[Tagging options]]
 * [[Chapters]]
-* [[Specifying generated output filenames from cuesheet]]
+* [[Configureing auto generate filenames]]
 
 ## refalac documentation
 
