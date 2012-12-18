@@ -1,4 +1,4 @@
-<p>Chapters are automatically created when you specify --concat, or --concat-cuesheet, or when input file has internal(embedded) cuesheet in it.</p>
+<p>Chapters are automatically created when you specify --concat, or --concat-cuesheet, or when input file has internal(embedded) cuesheet or chapters in it.</p>
 <p>You can also embed chapter using a text file with --chapter option. Chapter file format is either of the following:</p>
 <p>style 1</p>
 <pre style="border:1px solid black">00:00:00.000 Prologue
@@ -14,3 +14,4 @@ Chapter02=00:01:10.000
 Chapter02NAME=Electro Steel Corp.
 Chapter03=00:06:05.000
 </pre>
+<p>Time stamp format is HH:MM:SS.SSSSS..., where HH is integer for hour, MM is integer for minutes, and SS is floating point number for seconds with arbitrary number of digits after decimal point.</p>
