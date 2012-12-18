@@ -1,5 +1,5 @@
 <p>qaac accepts raw PCM, WAV, ALAC, MP3, and other LPCM formats supported by Apple AudioFile service. Also, qaac can read cue sheets.</p>
-<p>When libsndfile-1.dll is installed with qaac, qaac accepts some more formats available with libsndfile. Similarly, libFLAC.dll installation allows FLAC, and wavpackdll.dll for WavPack.</p>
+<p>When libsndfile-1.dll is installed with qaac, qaac accepts some more PCM formats available with libsndfile. Similarly, libFLAC.dll installation allows FLAC, and wavpackdll.dll for WavPack.</p>
 <p>Basically speaking, input format is automatically detected by qaac. Therefore, you don't have to care or specify what format you are feeding in. However, when you input raw PCM, you have to specify -R (--raw) option, with some other options to tell qaac it's PCM sample format.</p>
 <p><tt>--ignorelength</tt> is another option concerning inputs. When input is a WAV file and <tt>--ignorelength</tt> is specified, qaac will ignore the length described in the WAV header (length of the "data" chunk, which holds actual PCM data).</p>
 
