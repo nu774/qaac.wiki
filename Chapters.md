@@ -15,3 +15,4 @@ Chapter02NAME=Electro Steel Corp.
 Chapter03=00:06:05.000
 </pre>
 <p>Time stamp format is HH:MM:SS.SSSSS..., where HH is integer for hour, MM is integer for minutes, and SS is floating point number for seconds with arbitrary number of digits after decimal point.</p>
+<p>Internally, QuickTime chapter format can use the same timescale as audio track, therefore is sample accurate. On the other hand, timescale for Nero style chapter is always 100 nanoseconds (which is usually accurate enough).</p>
