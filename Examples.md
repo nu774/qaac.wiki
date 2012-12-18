@@ -59,7 +59,6 @@
 </p>
 <p>If you have folder.jpg (or something) in your encoding <strong>destination folder</strong>, and want to embed it to the result, use the setting like following:</p>
 <pre>-V 127 --artwork folder.jpg -o %d -</pre>
-<p>However, if you have folder.jpg (or somehing) in your <strong>source folder</strong> and it's different from destination folder, you have to pass fullpath of folder.jpg to qaac. Therefore, your setting option will gets more complex.</p>
 <h3>Exact Audio Copy</h3>
 <p>Eyolv André Øverland has kindly written and sent me a good documentation. You can download the doc as the zip archive (it's in docx format): <a href="https://sites.google.com/site/qaacpage/usage/EACQAAC.zip?attredirects=0">EACQAAC.zip</a> </p>
 <p>EAC has changed it's placeholder format in the recent version, and this doc is for the newer version.</p>
