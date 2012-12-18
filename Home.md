@@ -14,7 +14,7 @@
 * [[Multichannel  handling]]
 * [[Tagging options]]
 * [[Chapters]]
-* [[Configureing auto generate filenames]]
+* [[Configureing auto generated filenames]]
 
 ## refalac documentation
 
