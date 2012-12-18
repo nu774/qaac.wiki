@@ -102,4 +102,3 @@
 </tbody>
 </table>
 <p>As you can see, iTunes is using either ABR or CVBR. If you want the same result as   iTunes Plus, just use -v256 -q2 (-q2 is set by default, so actually -v256 is enough).</p>
-<p>However, in theory, if you want maximum quality in minimum file size, you had better use TVBR.</p>
