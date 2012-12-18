@@ -1,4 +1,5 @@
-<p>When input from cuesheet, you can tell qaac how to generate filename per track with --fname-format option.</p>
+<p>qaac automatically generates output filename based on input filenames, or tags. In case of cuesheet input without --concat, tags are always used. Otherwise, input filename is used by default. You can use --fname-from-tag option to force tag based filename generation.</p>
+<p>Using additional --fname-format option, you can configure generated filename more precisely.</p>
 <p>By default, if you don't specify --fname-format option, format <tt>"${tracknumber}${title&amp; }${title}"</tt> is applied, and this results in a file named like "01 A Hard Day's Night.m4a". You must feed file name part(before extension) only. ".m4a" is automatically added by qaac, according to other options.</p>
 <p>I will explain the rules.</p>
 <ol>
