@@ -1,5 +1,5 @@
 <pre>
-qaac 2.00
+qaac 2.09
 Usage: qaac [options] infiles....
 
 "-" as infile means stdin.
@@ -69,13 +69,17 @@ Main options:
 -S, --stat&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Save bitrate statistics into file.
 --log &lt;filename&gt;&nbsp; &nbsp; &nbsp; &nbsp;Output message to file.
 
-Option for single output file:
+Option for output filename generation:
+--fname-from-tag&nbsp; &nbsp; &nbsp; &nbsp;Generate filename based on metadata of input.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;By default (without this option), output filename is
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;same as input (except for file extension).
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Name generation can be tweaked by --fname-format.
+--fname-format &lt;string&gt;&nbsp; &nbsp;Format string for output filename.
+
+Option for single output:
 -o &lt;filename&gt;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Output filename
 --concat&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Encode whole inputs into single file. 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Requires output filename (with -o)
-
-Option for cue sheet input:
---fname-format &lt;string&gt;&nbsp; &nbsp;Format string for output filename.
 
 Options for Raw PCM input only:
 -R, --raw&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Raw PCM input.
