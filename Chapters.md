@@ -1,4 +1,4 @@
-<p>Chapters are automatically created when you specify --concat, or --concat-cuesheet, or when input file has internal(embedded) cuesheet or chapters in it. qaac will create both of QuickTime style chapter format (which is implemented as a TEXT track), and Nero style chapter format.</p>
+<p>Chapters are automatically created when you specify --concat, or when input file has internal(embedded) cuesheet or chapters in it. qaac will create both of QuickTime style chapter format (which is implemented as a TEXT track), and Nero style chapter format.</p>
 <p>You can also create chapters using a text file with --chapter option. Chapter file format is either of the following:</p>
 <p>style 1</p>
 <pre style="border:1px solid black">00:00:00.000 Prologue
