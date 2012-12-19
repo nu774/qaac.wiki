@@ -28,5 +28,5 @@
 
 <h2><a name="q5">With Apple's afconvert command, I can configure quality (-q) 0-127. qaac allows only 0-2. Why?</a></h2>
 <p>At API level, CoreAudio allows value in 0-127 for kAudioConverterCodecQuality property. The interface of afconvert command simply reflects it.</p>
-<p>However, AAC codec (currently) only supports 3 actually functional quality steps (32, 64, and 96), and 0-127 are simply rounded to these values. -q [0-2] of qaac is mapped to 32, 64, or 96, and written into tool tag.</p>
+<p>However, AAC codec only supports 3 actually functional quality steps (32, 64, and 96), and 0-127 are simply rounded to these values. -q [0-2] of qaac is mapped to 32, 64, or 96, and written into tool tag.</p>
 <p>Maybe I should have changed interface of qaac to directly use these actual values. 0-2 has been used just for historical reason. It was more natural way when qaac was based on QuickTime.</p>
