@@ -107,4 +107,4 @@
 </tr>
 </tbody>
 </table>
-<p>As you can see, iTunes is using either ABR or CVBR. If you want the same result as   iTunes Plus, just use -v256 -q2 (-q2 is set by default, so actually -v256 is enough).</p>
+<p>As you can see, iTunes is only using either ABR or CVBR. If you want the same result as iTunes Plus, just use -v256 -q2 (-q2 is set by default, so actually -v256 is enough).</p>
