@@ -67,7 +67,7 @@
 <table>
 <tr><td>0<td>9<td>18<td>27<td>36<td>45<td>54<td>63<td>73<td>82<td>91<td>100<td>109<td>118<td>127
 </table>
-<p>63 might be a good place to start with. Since it's positioned at mid center, you might consider it as "mid quality". However, it's typical bitrate for redbook format is around 128kbps or so, which is usually considered to be good for AAC (remember iTunes music store has been using 128kbps, before iTunes plus has come out). Of course, noboby but you can decide what setting is appropriate for you. Decide by yourself using your ears.</p>
+<p>63 might be a good place to start with. Since it's positioned at mid center, you might consider it as "mid quality". However, it's typical bitrate for redbook format is around 128kbps or so, which is usually considered to be good for AAC (remember iTunes music store has been using 128kbps ABR, before iTunes plus has come out). Of course, noboby but you can decide which setting is appropriate for you. Decide by yourself using your ears.</p>
 
 <p>For CBR, ABR, and CVBR, bitrate 0 means "highest bitrate available". Therefore,</p>
 <pre>qaac -c0 foo.wav</pre>
