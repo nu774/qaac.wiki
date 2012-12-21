@@ -126,8 +126,8 @@
 <li>ALAC supports 3ch, 4ch(C L R Cs), 5ch, 5.1ch, 6.1ch, 7.1ch.</li>
 <li>Many more channel layout such as 1.1ch are supported as input, but they are not available for AAC/ALAC encoding. WAV output is OK. Maximum channel number is 8.
 </li>
-<li>Difference in input channel ordering is OK. Therefore, "C L R" (used by ALAC) is available as input. Apple defines quite many layout including simple order difference, and they can be used in AIFF or CAF format (using chan chunk). qaac supports them as far as possible, and channels are correctly reordered for the output format.
-<li>QuickTime (and Adobe Audition) maps SL/SR to Lsd/Rsd, BL/BR to Ls/Rs. However, Ls/Rs and Rls/Rrs are more preferably used by dolby (and QuickTime), and in their mapping Rls/Rrs have no corresponding in WAV. qaac tries to take care of these mapping issue.
+<li>Difference in input channel order is accepted as long as channel layout is the same. For example, "C L R" (used by ALAC) is not in the above table as input, but it is merely an order difference with FL FR FC, and thus available. Channels are correctly reordered for the output format. In Microsoft WAV format, channel order is always fixed for the same layout. AIFF and CAF allows many order variations.
+<li>QuickTime (and Adobe Audition) maps SL/SR to Lsd/Rsd, BL/BR to Ls/Rs. However, Ls/Rs and Rls/Rrs are more preferably used by Dolby (and QuickTime), and in their mapping Rls/Rrs have no corresponding in WAV. qaac tries to take care of these mapping issue.
 </ul>
 <p>Meaning of abbreviation:</p>
 <ol>
