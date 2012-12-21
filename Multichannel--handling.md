@@ -120,12 +120,14 @@
 
 <p>Some notes:</p>
 <ul>
-<li>3ch AAC was supported from CoreAudioToolbox.dll version 7.9.8.1.
+<li>3ch AAC is supported since CoreAudioToolbox.dll version 7.9.8.1.
 <li>4ch(C L R Cs), 5ch, 6ch, 6.1ch, 7ch, 8ch are not supported by HE encoder. In other words, only 4ch(quad), 5.1ch, 7.1ch are supported.
 </li>
 <li>ALAC supports 3ch, 4ch(C L R Cs), 5ch, 5.1ch, 6.1ch, 7.1ch.</li>
 <li>Many more channel layout such as 1.1ch are supported as input, but they are not available for AAC/ALAC encoding. WAV output is OK. Maximum channel number is 8.
-</li></ul>
+</li>
+<li>Difference in input channel ordering is OK. Therefore, "C L R" (used by ALAC) is available as input. Apple defines quite many layout including simple order difference, and they can be used in AIFF or CAF format (using chan chunk). qaac supports them as far as possible, and channels are correctly reordered for the output format.
+</ul>
 <p>Meaning of abbreviation:</p>
 <ol>
 <li>Front Left - FL, L
