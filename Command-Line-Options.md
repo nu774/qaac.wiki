@@ -1,5 +1,5 @@
 <pre>
-qaac 2.09
+qaac 2.14
 Usage: qaac [options] infiles....
 
 "-" as infile means stdin.
@@ -39,10 +39,20 @@ Main options:
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;avoid clipping introduced by DSP.
 -N, --normalize&nbsp; &nbsp; &nbsp; &nbsp; Normalize (works in two pass. generates HUGE tempfile
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;for large input)
---delay &lt;millisecs&gt;&nbsp; &nbsp; When positive value is given, prepend silence at the
+--delay &lt;[[hh:]mm:]ss[.ss..]|ns&gt;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Specify delay either by time or number of samples.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;When positive value is given, prepend silence at the
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;begining to achieve delay of specified amount.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;When negative value is given, specified length is
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;dropped from the beginning.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Example:
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;--delay -2112s : trim 2112 samples at beginning
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;--delay 1.234&nbsp; : prepend 1.234 seconds silence
+--no-delay&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Compensate encoder delay by prepending 960 samples 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;of scilence, then trimming 3 AAC frames from 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;the beginning (and also tweak iTunSMPB).
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;This option is mainly intended for resolving
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;resolving A/V sync issue of video. 
 --matrix-preset &lt;name&gt; Specify preset remixing matrix name.
 --matrix-file &lt;file&gt;&nbsp; &nbsp;Specify file containing remixing matrix.
 --no-matrix-normalize&nbsp; Don't automatically normalize(scale) matrix
@@ -80,6 +90,19 @@ Option for single output:
 -o &lt;filename&gt;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Output filename
 --concat&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Encode whole inputs into single file. 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Requires output filename (with -o)
+
+Option for cuesheet input only:
+--cue-tracks &lt;n[-n][,n[-n]]*&gt;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Limit extraction to specified tracks.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Tracks can be specified with comma separated numbers.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Hyphen can be used to denote range of numbers.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Tracks non-existent in the cue are just ignored.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Numbers must be in the range 0-99.
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Example:
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;--cue-tracks 1-3,6-9,11
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-&gt; equivalent to --cue-tracks 1,2,3,6,7,8,9,11
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;--cue-tracks 2-99
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-&gt; can be used to skip first track (and HTOA)
 
 Options for Raw PCM input only:
 -R, --raw&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Raw PCM input.
