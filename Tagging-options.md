@@ -5,7 +5,7 @@
 <pre>--tag "soar:suzanne vega"</pre>
 <p>will put "Sort Artist" tag.</p>
 <p>Some tags such as stik or sfID have value of ID numbers. You can set these tags by explicitly giving the number, or corresponding string name. In the case of sfID (country code of iTMS), you can use country name or ISO 3166-1 alpha-3 Code described on the mp4v2 document.</p>
-<p>Finally, for some tag which starts with U+00A9 (copyright sign), you can skip first copyright sign and enter 3 chars as <i>fcc</i>.</p>
+<p>Finally, for tags stating with U+00A9 (copyright sign), you can skip first copyright sign and enter 3 chars as <i>fcc</i>.</p>
 <h2>--long-tag option</h2>
 <pre>--long-tag &lt;name&gt;:&lt;value&gt;</pre>
 <p>can be used for arbitrary custom tag.</p>
