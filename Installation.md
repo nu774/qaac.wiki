@@ -12,7 +12,7 @@
 </dt>
 <dd>Download wavpackdll.zip from <a href="http://www.wavpack.com/downloads.html">http://www.wavpack.com/downloads.html</a>. Install wavpackdll.dll in the archive into the same directory with qaac.exe.
 </dd>
-<dt>
+<dt>TAK
 </dt>
 <dd>Download tak-x.x.x.zip from <a href="http://www.thbeck.de/Tak/Tak.html">http://www.thbeck.de/Tak/Tak.html</a>. Install tak_deco_lib.dll in the archive into the same directory with qaac.exe.
 </dd>
