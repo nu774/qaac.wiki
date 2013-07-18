@@ -25,7 +25,7 @@
 <h3>Using named pipe</h3>
 <p>At first, execute something like the following in one command prompt window.</p>
 <pre>qaac --adts -o \\.\pipe\foo.aac foo.wav</pre>
-<p>Secondly, execute something like the following in another command prompt window.</p>
+<p>Then, execute something like the following in another command prompt window.</p>
 <pre>x264 --audiofile \\.\pipe\foo.aac --acodec copy -o bar.mp4 video.avs </pre>
 <p>In this example, qaac will create named pipe <tt>\\.\pipe\foo.aac</tt>, and wait for connection. When second command line is executed, qaac starts encoding and feed to the named pipe. Second command line tells x264 (with audio support built-in) to read audio from <tt>\\.\pipe\foo.aac</tt>, and just mux it without encoding. x264 doesn't even know if it is a named pipe, but it just works.</p>
 <p>You can use arbitrary name for named pipe, but it must start with "\\.\pipe\".</p>
