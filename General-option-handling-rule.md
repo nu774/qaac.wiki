@@ -1,7 +1,7 @@
 <p>qaac.exe uses (Unicode version of) BSD getopt as a command-line parser. Therefore, qaac's command-line handling is the same with ordinary CLI apps/commands. If you are an experienced Unix user, you should be already familiar with it.</p>
 
-<p>qaac takes one or more options, and one more more argument -- which specifies input files for encoding. Options can be omitted, but the input file argument is always necessary, except for --check (--check doesn't require input file).</p>
-<p>The order of (independent) options and filename arguments is not important. The following two lines tell the same thing.</p>
+<p>qaac takes one or more options, and one more more argument -- which specifies input files for encoding. Options can be omitted, but the input file argument is always necessary, except for --check or --format (these two option are for showing some information about qaac, and don't require input file).</p>
+<p>Order of (independent) options and filename arguments is not important. The following two lines tell the same thing.</p>
 <pre>qaac -A input.wav -o output.m4a</pre>
 <pre>qaac -o output.m4a input.wav -A</pre>
 <p>In the following, I will explain how it works. If you are familiar with Unix commands, you can skip reading.</p>
