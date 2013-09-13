@@ -27,7 +27,7 @@ R = 0 * L + 1 * R + 0.7071 * C
 0 1 0.7071 0 0.4899j 0.87189j
 </pre>
 <p>This is 2x6 matrix, therefore can be used for downmixing 6ch to 2ch.</p>
-<p>Here, imaginary value with "j" is used. You can use real value, or pure imaginary value like this(with j), for each matrix element. Real value means gain of the channel. Imaginary value means 90 degree phase shifting, and it's real coefficient means gain of the channel.</p>
+<p>Here, imaginary value with "j" is used. You can use real value, or pure imaginary value like this(with j), for each matrix element. Imaginary value means 90 degree phase shifting, and it's real coefficient means gain of the channel.</p>
 <p>If you want to achieve the pure effect of phase shift, try something like this:</p>
 <pre>1j
 </pre>
