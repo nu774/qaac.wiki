@@ -1,6 +1,6 @@
 <p>You can play with fully customizable matrix mixer either by --matrix-preset or --matrix-file option. In both cases, you have to prepare a text file containing matrix spec.</p>
 <p>You can directly pass path name of the matrix file with --matrix-file. On the other hand, --matrix-preset searches the file from pre-defined directories. As the option name implies, this is designed so that you can create your own preset files, and specify with their names.</p>
-<p><tt>"--matrix-preset=foo"</tt> searches the following files, in the following order.</p>
+<p><tt>--matrix-preset=foo</tt> searches the following files, in the following order.</p>
 <ol>
 <li><tt>%HOME%\.qaac\matrix\foo.txt</tt>  (%HOME% is environment variable. Be careful a dot before qaac)
 </li>
