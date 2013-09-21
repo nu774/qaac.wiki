@@ -60,7 +60,7 @@
 <dt><td>ALAC<td><dd><pre>-A -o %d -</pre>
 </dl>
 <p>%d is foobar2000's placeholder for output file name. Absence of %s (placeholder for input file name) implies that fb2k will feed input to encoder via pipe instead of temporary file, and "-" directs qaac to read from stdin, which is connected to the pipe.</p>
-<p>Since qaac can read sample formats like int32/float32/float64, You can set "Highest BPS supported" to 32.</p>
+<p>Since qaac accepts high bit depth sample formats like int32/float32/float64, You can set "Highest BPS supported" to 32.</p>
 <p>You might want to optionally add --no-optimize option. --no-optimize directs qaac not to optimize the MP4 container file after encoding. Optimizing is a bit time consuming process for very large files, and it's needless because foobar2000 will also touch encoded file after encoding has finished, to write it's own tags or something.
 </p>
 <p>If you have folder.jpg (or something) in your encoding <strong>destination folder</strong>, and want to embed it to the result, use the setting like following:</p>
