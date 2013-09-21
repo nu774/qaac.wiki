@@ -53,9 +53,15 @@
 <h2>GUI front-end examples</h2>
 <p>You just only have to know how to specify input and output filename for each front-end. Other things are the same with direct command-line usage.</p>
 <h3>foobar2000</h3>
-<pre>-A -o %d -</pre>
-<p>This is an example for ALAC encoding. %d is foobar2000's placeholder for output file name. Here "-" is used for input, which tells qaac to use pipe input.</p>
-<p>You might want to add --no-optimize option here. --no-optimize tells qaac not to optimize the MP4 container file after encoding. Optimizing is a bit time consuming process for very large files, and it's needless because foobar2000 will also touch encoded file after encoding has finished, to write it's own tags or something.
+<dl>
+<dt>AAC LC, TVBR 72<dd><pre>-V72 -o %d -</pre>
+<dt>AAC LC, iTunesPlus<dd><pre>-v256 -o %d -</pre>
+<dt><td>HE-AAC, CVBR 64<dd><pre>--he -v64 -o %d -</pre>
+<dt><td>ALAC<td><dd><pre>-A -o %d -</pre>
+</dl>
+<p>%d is foobar2000's placeholder for output file name. Absence of %s (placeholder for input file name) implies that fb2k will feed input to encoder via pipe instead of temporary file, and "-" directs qaac to read from stdin, which is connected to the pipe.</p>
+<p>Since qaac can read sample formats like int32/float32/float64, You can set "Highest BPS supported" to 32.</p>
+<p>You might want to optionally add --no-optimize option. --no-optimize directs qaac not to optimize the MP4 container file after encoding. Optimizing is a bit time consuming process for very large files, and it's needless because foobar2000 will also touch encoded file after encoding has finished, to write it's own tags or something.
 </p>
 <p>If you have folder.jpg (or something) in your encoding <strong>destination folder</strong>, and want to embed it to the result, use the setting like following:</p>
 <pre>-V 127 --artwork folder.jpg -o %d -</pre>
