@@ -5,6 +5,6 @@
 <p>Note that in this implementation, actual release time will be approximately equal to attack + release given by parameter. This is by nature of "smooth, decoupling peak detector" in the paper, used by this compressor.<p>
 <h2>Example</h2>
 <table>
-<tr><td>--drc -9.5:2.25:0:0.1:40<td>threshold:-9.5dBFS<br>2.25:1 compresion<br>knee width 0dB (=hard knee)<br>attack time 0.1ms<br>release time 40ms<td>
+<tr><td><tt>--drc -9.5:2.25:0:0.1:40<tt><td>threshold:-9.5dBFS<br>2.25:1 compresion<br>knee width 0dB (=hard knee)<br>attack time 0.1ms<br>release time 40ms<td>
 </table>
 <p>Note that this is example is not a "recommendation", but just illustrates how to set each parameters. There's no single solution that works everywhere.</p>
