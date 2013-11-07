@@ -4,7 +4,6 @@
 <p>When attack/release is set non-zero, computed control gain (adjustment to the volume) is lowpassed. This allows smooth transition to final stage through attack/release time, and also eliminates issues of straightforward peak sensing, where gain changes too quickly. Shape of transition is exponential in the log(dB) domain.</p>
 <p>Note that in this implementation, actual release time will be approximately equal to attack + release given by parameter. This is by nature of "smooth, decoupling peak detector" in the paper, used by this compressor.<p>
 <h2>Example</h2>
-<table>
-<tr><td><tt>--drc -9.5:2.25:0:0.1:40<tt><td>threshold:-9.5dBFS<br>2.25:1 compresion<br>knee width 0dB (=hard knee)<br>attack time 0.1ms<br>release time 40ms<td>
-</table>
-<p>Note that this is example is not a "recommendation", but just illustrates how to set each parameters. There's no single solution that works everywhere.</p>
+<pre>--drc -9.5:2.25:0:0.1:40</pre>
+<p>threshold:-9.5dBFS<br>2.25:1 compresion<br>knee width 0dB (=hard knee)<br>attack time 0.1ms<br>release time 40ms</p>
+<p>Note that this is example is by no means a "recommendation", but just illustrates how to set parameters. There's no single solution that works everywhere.</p>
