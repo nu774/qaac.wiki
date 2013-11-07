@@ -12,6 +12,7 @@
 * [[Sample rate conversion]]
 * [[Matrix mixer]]
 * [[Multichannel  handling]]
+* [[Dynamic range compression]]
 * [[Tagging options]]
 * [[Chapters]]
 * [[Configuring auto generated filenames]]
