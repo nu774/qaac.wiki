@@ -7,4 +7,4 @@
 <h2>Example</h2>
 <pre>--drc -4.5:2.25:0:1.5:150</pre>
 <p>threshold:-4.5dBFS<br>2.25:1 compresion<br>knee width 0dB (=hard knee)<br>attack time 1.5ms<br>release time 150ms</p>
-<p>Note that this is example is by no means a "recommendation", but just illustrates how to set parameters. As for dynamic range compression, there's no single "best" solution that works for everything.</p>
+<p>Note that this example is by no means a "recommendation", but just illustrates how to set parameters. As for dynamic range compression, there's no single "best" solution that works for everything.</p>
