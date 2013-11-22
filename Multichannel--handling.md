@@ -124,6 +124,10 @@
 <li>4ch(C L R Cs), 5ch, 6ch, 6.1ch, 7ch, 8ch are not supported by HE encoder. In other words, only 4ch(quad), 5.1ch, 7.1ch are supported.
 </li>
 <li>ALAC supports 3ch, 4ch(C L R Cs), 5ch, 5.1ch, 6.1ch, 7.1ch.</li>
+<li>AAC's standard 7.1ch layout is 7.1ch front (front 5ch + surround 2ch + LFE). 7.1ch rear (front 3ch + surround 2ch + rear surround 2ch + LFE) is not supported by Apple's encoder. However, since the latter is rather common, we accept it and map to 7.1ch front in the following way:<br>
+FL, FR -&gt; FLC, FRC
+SL, SR -&gt; L, R
+BL, BR -&gt; Ls, Rs
 <li>Many more channel layout such as 1.1ch are supported as input, but they are not available for AAC/ALAC encoding. WAV output is OK. Maximum channel number is 8.
 </li>
 <li>Difference in input channel order is accepted as long as channel layout is the same. For example, "C L R" (used by ALAC) is not in the above table as input, but it is merely an order difference with FL FR FC, and thus available. Channels are correctly reordered for the output format. In Microsoft WAV format, channel order is always fixed for the same layout. AIFF and CAF allows many order variations.
