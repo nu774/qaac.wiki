@@ -125,7 +125,7 @@
 </li>
 <li>ALAC supports 3ch, 4ch(C L R Cs), 5ch, 5.1ch, 6.1ch, 7.1ch.</li>
 <li>AAC's standard 7.1ch layout is 7.1ch front (front 5ch + surround 2ch + LFE). 7.1ch rear (front 3ch + surround 2ch + rear surround 2ch + LFE) is not supported by Apple's encoder. However, since the latter is rather common, we accept it and map to 7.1ch front in the following way:<br>
-FL, FR -&gt; FLC, FRC<br>
+FL, FR -&gt; Lc, Rc<br>
 SL, SR -&gt; L, R<br>
 BL, BR -&gt; Ls, Rs
 <li>Many more channel layout such as 1.1ch are supported as input, but they are not available for AAC/ALAC encoding. WAV output is OK. Maximum channel number is 8.
