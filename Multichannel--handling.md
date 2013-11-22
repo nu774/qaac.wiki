@@ -130,7 +130,8 @@ SL, SR -&gt; L, R<br>
 BL, BR -&gt; Ls, Rs
 <li>Many more channel layout such as 1.1ch are supported as input, but they are not available for AAC/ALAC encoding. WAV output is OK. Maximum channel number is 8.
 </li>
-<li>Difference in input channel order is accepted as long as channel layout is the same. For example, "C L R" (used by ALAC) is not in the above table as input, but it is merely an order difference with FL FR FC, and thus available. Channels are correctly reordered for the output format. In Microsoft WAV format, channel order is always fixed for the same layout. AIFF and CAF allows many order variations.
+<li>Difference in input channel order is accepted as long as channel layout is the same. For example, "C L R" (used by ALAC) is not present in the table above as an input, but it differs from "FL FR FC" only in channel order, hence available. In Microsoft WAV format, channel order is always fixed for the same layout. AIFF and CAF allows many order variations. qaac automatically normalizes channel order to Microsoft order before processing, and finally reorder to AAC/ALAC order before encoding.
+<li>When channel layout is not declared in the input file, you can force layout by --chanmask option. If channels are not ordered in the Microsoft WAV order, you will also need --chanmap option.
 <li>QuickTime (and Adobe Audition) maps SL/SR to Lsd/Rsd, BL/BR to Ls/Rs. However, Ls/Rs and Rls/Rrs are more preferably used by Dolby (and QuickTime), and in their mapping Rls/Rrs have no corresponding in WAV. qaac tries to take care of these mapping issue.
 </ul>
 <p>Meaning of abbreviation:</p>
