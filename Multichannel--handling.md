@@ -92,19 +92,19 @@
 </td>
 </tr>
 <tr>
-<td>7.1ch</td>
+<td>7.1ch front</td>
 <td>FL FR FC LF BL BR FLC FRC</td>
 <td>C Lc Rc L R Ls Rs LFE
 </td>
 </tr>
 <tr>
-<td>7.1ch</td>
+<td>7.1ch front</td>
 <td>FL FR FC LF FLC FRC SL SR</td>
 <td>C Lc Rc L R Ls Rs LFE
 </td>
 </tr>
 <tr bgcolor="pink">
-<td>7.1ch *</td>
+<td>7.1ch rear*</td>
 <td>FL FR FC LF BL BR SL SR</td>
 <td>C Lc Rc L R Ls Rs LFE<br>
 </td>
