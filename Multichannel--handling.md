@@ -8,7 +8,7 @@
 </td>
 </tr>
 <tr bgcolor="pink">
-<td>3ch (ALAC only) *</td>
+<td>3ch*</td>
 <td>FL FR FC</td>
 <td>C L R
 </td>
