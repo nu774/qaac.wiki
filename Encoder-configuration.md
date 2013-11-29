@@ -61,12 +61,13 @@
 </tr>
 </tbody>
 </table>
-<p>By default, qaac selects TVBR with quality value 91. However, this doesn't mean it is a recommended setting. TVBR stands for True VBR, and described just as "VBR" by Apple. If you want to know detailed meaning of them, read <a href="http://developer.apple.com/library/mac/#technotes/tn2008/tn2237.html">Apple's description</a>.</p>
 <p>For example, "-a 128" means encoding strategy is ABR and target bit rate is 128kbps. "-V 127" means encoding strategy is TVBR and quality is 127. TVBR quality is a value between 0 and 127, and bigger value result in bigger file size, better sound quality.</p>
-<p>Although TVBR option allows arbitrary value in 0-127 range, internally AAC codec has only 15 actually functional quality steps, and the value is get round to one of the following:</p>
+<p>By default, qaac selects TVBR with quality value 91. However, this doesn't mean it is a recommended setting.</p>
+<p>Although TVBR option allows arbitrary value in 0-127 range, internally AAC codec has only 15 actually functional quality steps, therefore the value is get rounded to one of the following:</p>
 <table>
 <tr><td>0<td>9<td>18<td>27<td>36<td>45<td>54<td>63<td>73<td>82<td>91<td>100<td>109<td>118<td>127
 </table>
+<p>You can see this "actual quality value" written in the tool tag (in case of M4A output).</p>
 <p>63 might be a good place to start with. Since it's positioned at mid center, you might take it as "mid quality". However, it's typical bitrate for redbook format is around 128kbps or so, which is usually considered to be good for AAC (remember iTunes music store has been using 128kbps ABR, before iTunes plus has come out). Of course, noboby but you can decide which setting is appropriate for you. Decide by yourself using your ears.</p>
 
 <p>For CBR, ABR, and CVBR, bitrate 0 means "highest bitrate available". Therefore,</p>
@@ -75,7 +76,7 @@
 <pre>qaac -c320 foo.wav</pre>
 <p>for 2ch stereo. Actual bitrate value varies with number of channels, sample rate, and LC/HE. If you choose HE encoding with --he, -v0 (CVBR with highest bitrate) is selected as default. You can see available combinations of channel layout, sample rate, and bitrate by the following command:</p>
 <pre>qaac --formats</pre>
-<p>--quality is an another option concerning quality, and you might be confused. This is the same with the previous dialog's "Quality". This option controls not file size, but the trade off between encoding speed/quality. Bigger value means higher quality, and slower encoding speed. By default, qaac uses 2 (best quality, slowest speed). Usually, higher -q setting seems to produce smaller file.</p>
+<p>--quality is an another option concerning quality, and you might be confused. This is the same as the previous dialog's "Quality". This option controls not file size, but the trade off between encoding speed/quality. Bigger value means higher quality, and slower encoding speed. By default, qaac uses 2 (best quality, slowest speed). Usually, higher -q setting seems to produce smaller file.</p>
 
 <h2>Relation to iTunes encoder setting</h2>
 <p>Just for your information, the following is the iTunes import setting, and it's equivalence for qaac (at 2011/10/11, iTunes 10.4.1).</p>
