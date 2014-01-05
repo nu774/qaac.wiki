@@ -7,7 +7,8 @@
 </ol>
 
 <h2><a name="q1">It doesn't work!</a></h2>
-<p>It's most likely due to wrong command like you give. Try directly from command prompt and see what qaac says. Note that you need -o to specify output filename. The following is OK:</p>
+<p>Make sure you have installed AppleApplicationSupport components. In order to check if qaac can see the required libraries, open command prompt and run "qaac --check".</p>
+<p>If you have AppleApplicationSupport, it's most likely due to wrong command like you give. Try directly from command prompt and see what qaac says. Note that you need -o to specify output filename. The following is OK:</p>
 <pre>qaac input.wav -o output.m4a</pre>
 <p>The following is wrong:</p>
 <pre>qaac input.wav output.m4a</pre>
