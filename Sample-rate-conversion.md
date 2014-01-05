@@ -1,7 +1,7 @@
 <p>Sample rate conversion is done on the following cases:</p>
 <ul>
 <li>You specified --rate with explicit sampling rate (in Hz). (--rate 44100 or something)
-<li>You are encoding to AAC and source rate is not allowed by spec, or encoder has decided to downsampling.
+<li>You are encoding to AAC and source rate is not allowed by spec, or encoder has decided downsampling.
 </ul>
 <p>By default, qaac works as if <tt>--rate=keep</tt> specified. <tt>--rate keep</tt> tries to keep the same sampling rate as source.</p>
 <p>On the other hand, <tt>--rate auto</tt> lets encoder choose the optimal sampling rate. This changes the behavior when the target bitrate is low, and <tt>--rate auto</tt> also allows you to specify lower bitrate than for <tt>--rate keep</tt>.</p>
