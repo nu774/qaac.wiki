@@ -1,5 +1,5 @@
 <h3>Selecting output mode</h3>
-<p>You have to pick one of output modes, that are mutually exclusive:</p>
+<p>You have to pick one of the following output modes, that are mutually exclusive:</p>
 <table border="1">
 <tr><th>output mode<th>option
 <tr><td>AAC TVBR<td>--tvbr, -V (default)
