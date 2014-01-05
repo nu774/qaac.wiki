@@ -13,7 +13,7 @@
 </table>
 <p>The last two are exceptional in a sense that they don't output to a file.</p>
 <p>AAC output mode options take integer value (option argument) to specify bitrate or quality. --tvbr takes quality value between 0 to 127 (bigger result in better quality, larger file size). Others take bitrate in kbps. For example, "-a 128" means ABR 128kbps. When you don't specify output mode at all, "--tvbr 91" is chosen as default configuration.</p>
-<p>For AAC output mode, there exists an another option named --quality, and you might be confused. Unlike bitrate or TVBR quality, this option controls not quality/size trade off but quality/speed trade off. Bigger value means higher quality (or smaller file size), and slower encoding speed. By default, qaac chooses --quality 2. Probably you don't have to touch this option unless you have a special reason to do so.</p>
+<p>For AAC output mode, there exists an another option named --quality (-q), and you might be confused. Unlike bitrate or TVBR quality, this option controls not quality/size trade off but quality/speed trade off. Bigger value means higher quality (or smaller file size), and slower encoding speed. By default, qaac chooses --quality 2. Probably you don't have to touch this option unless you have a special reason to do so.</p>
 <p>As for AAC output mode other than TVBR, you can additionally set --he to enable HE encoding mode.</p>
 
 <h2>Selecting output file format</h2>
