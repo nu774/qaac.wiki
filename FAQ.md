@@ -18,7 +18,7 @@
 <p>Binaries (dll and exe) inside of x86 are 32bit binaries, and available on both 32bit / 64bit OS.</p>
 <p>Binaries inside of x64 are 64bit binaries, and available only on 64bit only.</p>
 <p>Generally speaking, 64bit exe can only load 64bit dll, and vice versa. Note that MSVC runtime dll(msvcr120.dll and msvcp120.dll) share the same name between 32bit and 64bit version. Although they share the same name they are different, and required by different binaries. Therefore, you cannot overwrite/mix them into the same directory.</p>
-<p>In case you have installed MSVC runtime in your system, you don't need these DLLs.</p>
+<p>In case you have installed MSVC runtime in your system, you don't need these MSVC runtime DLLs.</p>
 
 <h2><a name="q3">How should I setup -b (bits per sample) option?</a></h2>
 <p>If you are encoding to AAC, there's no such concept of "bits per sample" in the same sense of PCM audio. Therefore, you don't need it (you can use it, but it's simply ignored).</p>
