@@ -1,4 +1,4 @@
-<h3>Selecting output mode</h3>
+<h2>Selecting output mode</h2>
 <p>You have to pick one of the following output modes, that are mutually exclusive:</p>
 <table border="1">
 <tr><th>output mode<th>option
