@@ -42,7 +42,7 @@
 </th>
 </tr>
 <tr>
-<td>Good Quality(128k)</td>
+<td>High Quality(128k)</td>
 <td>-a128 -q1
 </td>
 </tr>
