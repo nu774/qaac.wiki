@@ -2,10 +2,10 @@
 <p>You have to pick one of output modes, that are mutually exclusive:</p>
 <table border="1">
 <tr><th>output mode<th>option
-<tr><td>AAC TVBR<th>--tvbr, -V (default)
-<tr><td>AAC CVBR<th>--cvbr, -v
-<tr><td>AAC ABR<th>--abr, -a
-<tr><td>AAC CBR<th>--cbr, -c
+<tr><td>AAC TVBR<td>--tvbr, -V (default)
+<tr><td>AAC CVBR<td>--cvbr, -v
+<tr><td>AAC ABR<td>--abr, -a
+<tr><td>AAC CBR<td>--cbr, -c
 <tr><td>ALAC<td>--alac, -A
 <tr><td>PCM(decode)<td>--decode, -D
 <tr><td>Playback<td>--play
