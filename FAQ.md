@@ -22,7 +22,7 @@
 
 <h2><a name="q3">How should I setup -b (bits per sample) option?</a></h2>
 <p>If you are encoding to AAC, there's no such concept of "bits per sample" in the same sense of PCM audio. Therefore, you don't need it (you can use it, but it's simply ignored).</p>
-<p>If you are encoding to ALAC losslessly, just don't touch it. Otherwise, use it only when you actually want to <b>change</b> output bit depth. The purpose of this option is to <b>change</b> output bit depth. If you don't touch it (and don't apply any DSP), output bit depth will be the same as input, and this is usually what you want. If you apply some DSP such as sample rate conversion or lowpass filter, internal sample format is converted to float. Therefore, you might want to use -b to get 16 or 24bit result.</p>
+<p>If you are encoding to ALAC losslessly, just don't touch it. Otherwise, use it only when you actually want to <b>change</b> output bit depth. The purpose of this option is to <b>change</b> output bit depth. If you don't touch it (and don't apply any DSP), output bit depth will be the same as input, and this is usually what you want. If you apply some DSP such as sample rate conversion or lowpass filter, internal sample format is converted to float. Therefore, you have to use -b to get 16 or 24bit result.</p>
 
 <h2><a name="q4">How should I setup --rate option?</a></h2>
 <p>Usually you don't need it. This is an option to <b>change</b> sample rate, so use it only when you actually want to do sample rate conversion. If you are encoding to AAC, lower sampling rate (or --rate auto) allows you to use more lower bitrate setting.</p>
