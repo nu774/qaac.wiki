@@ -4,8 +4,8 @@
 <p><tt>--ignorelength</tt> is another option concerning inputs. When input is a WAV file and <tt>--ignorelength</tt> is specified, qaac will ignore the length described in the WAV header (length of the "data" chunk, which holds actual PCM data).</p>
 
 <h2>Handling of multiple input, or cuesheet</h2>
-<p>You can feed multiple input to qaac. Standard wildcards are usable (* and ?). However, you have to be careful. Same options such as encoder settings and tagging options are applied to <b>all</b> input files.</p>
-<p>Basically, each input file is encoded into separated files. Thus, input and ouput relation is 1 to 1. However, this can change if you feed cuesheet, or if you specify <tt>--concat</tt>.</p>
+<p>You can feed multiple input to qaac. Standard wildcards are usable (* and ?). However, you have to be careful. Same options such as encoder settings and tagging options are applied to <b>all</b> encodes.</p>
+<p>Basically, each input file is encoded into separated files. Thus, input/ouput relation is 1 to 1. However, story can be different if you feed cuesheet, or if you specify <tt>--concat</tt>.</p>
 <p>When <tt>--concat</tt> is specified, qaac encodes all input into a single file. In this case, chapter is generated indicating each input track position. Album related tags are fetched from first input file.</p>
 <p>Say, you have "01 first track.flac", "02 second track.flac", .... in a directory. When you want to encode these files into a "album image" file (with chapter embedded), you can simply say something like the following:</p>
 <pre>qaac -V63 --concat *.flac -o output.m4a</pre>
