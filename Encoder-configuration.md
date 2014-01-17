@@ -80,7 +80,7 @@
 </table>
 <p>As shown in the image, this example input doesn't start with / end with zero. To the encoder, this looks as very sharp discontinuous transient (cliff), and can be problematic.</p>
 <p>Second image (without smart padding) shows how it gets encoded if smart padding is disabled, and iTunes will encode like this. Silence is prepended/appended compared to the input due to encoder delay and padding.<br>
-How the result can be smoothly connected to the previous / next song depends on how well encoder could encode the cliffs at the beginning/ending. Usually, you have more possibility of hearing glitches when you give less bitrate.</p>
+How the result can be smoothly connected to the previous / next song depends on how well encoder could encode the cliffs at the beginning/ending. Generally, you have higher possibility of hearing glitches when you give less bitrate.</p>
 <p>Third image shows the encoded result when smart padding is applied. As shown in the image, beginning/ending is extended (to be exact, "extrapolated") by linear prediction.<br>
 Amount of delay/padding remains the same, and extrapolated portion is trimmed out on player side.</p>
 <p>By default, qaac applies smart padding. As for SBR, as a workaround for a bug of CoreAudio SBR encoder, qaac appends one extra padding frame to the end. You can change this default behavior by setting <tt>--no-smart-padding</tt> to achieve bit-identical result as iTunes.</p>
