@@ -12,12 +12,12 @@
 <tr><td>Peak scanning<td>--peak
 </table>
 <p>The last two are exceptional in a sense that they don't output to a file.</p>
-<p>AAC output mode options take integer value (option argument) to specify bitrate or quality. --tvbr takes quality value between 0 to 127 (bigger result in better quality, larger file size). Others take bitrate in kbps. For example, "-a 128" means ABR 128kbps. When you don't specify output mode at all, "--tvbr 91" is chosen as default configuration.</p>
-<p>For AAC output mode, there exists an another option named --quality (-q), and you might be confused. Unlike bitrate or TVBR quality, this option controls not quality/size trade off but quality/speed trade off. Bigger value means higher quality (or smaller file size), and slower encoding speed. By default, qaac chooses --quality 2. Probably you don't have to touch this option unless you have a special reason to do so.</p>
-<p>As for AAC output mode other than TVBR, you can additionally set --he to enable HE encoding mode.</p>
+<p>AAC output mode options take integer value (option argument) to specify bitrate or quality. <tt>--tvbr</tt> takes quality value between 0 to 127 (bigger result in better quality, larger file size). Others take bitrate in kbps. For example, <tt>-a 128</tt> means ABR 128kbps. When you don't specify output mode at all, <tt>--tvbr 91</tt> is chosen as default configuration.</p>
+<p>For AAC output mode, there exists an another option named ,<tt>--quality</tt> (<tt>-q</tt>), and you might be confused by this. Unlike bitrate or TVBR quality, this option controls not quality/size trade off but quality/speed trade off. Bigger value means higher quality (or smaller file size), and slower encoding speed. By default, qaac chooses <tt>--quality 2</tt>. Probably you don't have to touch this option unless you have a special reason to do so.</p>
+<p>As for AAC output mode other than TVBR, you can additionally set <tt>--he</tt> to enable HE encoding mode.</p>
 
 <h2>Selecting output file format</h2>
-<p>m4a is the default output file format for AAC and ALAC output mode, and WAV is the dafault output file format for PCM output mode. You can additionally set --adts(for AAC) or --caf(for everything) to change output file format.</p>
+<p>m4a is the default output file format for AAC and ALAC output mode, and WAV is the dafault output file format for PCM output mode. You can additionally set <tt>--adts</tt>(for AAC) or <tt>--caf</tt>(for everything) to change output file format.</p>
 
 <h2>TVBR quality steps</h2>
 <p>Although TVBR option allows arbitrary value in 0-127 range, internally AAC codec has only 15 actually functional quality steps, therefore the value is get rounded to one of the following:</p>
@@ -30,7 +30,7 @@
 <h2>Available bitrate</h2>
 <p>Available bitrate value for CVBR/ABR/CBR varies with number of channels, sample rate, and SBR option. You can see available combinations of channel layout, sample rate, and bitrate by the following command:</p>
 <pre>qaac --formats</pre>
-<p>0 as bitrate means "highest bitrate available". Therefore, "--CVBR 0" is equal to "--CVBR 320" for 2ch, 44.1kHz input.</p>
+<p>0 as bitrate means "highest bitrate available". Therefore, <tt>--CVBR 0</tt> is same as <tt>--CVBR 320</tt> for 2ch, 44.1kHz input.</p>
 
 <h2>Relation to iTunes encoder setting</h2>
 <p>Just for your information, the following is the iTunes import setting, and it's equivalence for qaac (at 2011/10/11, iTunes 10.4.1).</p>
