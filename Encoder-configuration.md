@@ -9,7 +9,7 @@
 <tr><td>ALAC<td>--alac, -A
 <tr><td>PCM(decode)<td>--decode, -D
 <tr><td>Playback<td>--play
-<tr><td>Scan and compute peak<td>--peak
+<tr><td>Peak scanning<td>--peak
 </table>
 <p>The last two are exceptional in a sense that they don't output to a file.</p>
 <p>AAC output mode options take integer value (option argument) to specify bitrate or quality. --tvbr takes quality value between 0 to 127 (bigger result in better quality, larger file size). Others take bitrate in kbps. For example, "-a 128" means ABR 128kbps. When you don't specify output mode at all, "--tvbr 91" is chosen as default configuration.</p>
