@@ -15,10 +15,10 @@
 <p>Since qaac can handle multiple input files, output.m4a is also taken as input file and it fails (since it doesn't exist).</p>
 
 <h2><a name="q2">What are these x86 and x64 folders? How should I install them?</a></h2>
-<p>Binaries (dll and exe) inside of x86 are 32bit binaries, and available on both 32bit / 64bit OS.</p>
-<p>Binaries inside of x64 are 64bit binaries, and available only on 64bit only.</p>
-<p>Generally speaking, 64bit exe can only load 64bit dll, and vice versa. Note that MSVC runtime dll(msvcr120.dll and msvcp120.dll) share the same name between 32bit and 64bit version. Although they share the same name they are different, and required by different binaries. Therefore, you cannot overwrite/mix them into the same directory.</p>
-<p>In case you have installed MSVC runtime in your system, you don't need these MSVC runtime DLLs.</p>
+<p>Binaries (dll and exe) inside of x86 are 32bit binaries, and available on both 32bit / 64bit windows.</p>
+<p>Binaries inside of x64 are 64bit binaries, and available only on 64bit windows only.</p>
+<p>Generally speaking, 64bit exe can only load 64bit dll, and vice versa. Note that MSVC runtime dll(msvcr120.dll and msvcp120.dll) share the same name between 32bit and 64bit version. Although they share the same name they are different, and required by different binaries. Therefore, you cannot overwrite/mix them into the same directory. When both of 32bit and 64bit dll with the same name are placed in some different directories in the PATH, correct one will be picked up by the OS loader.</p>
+<p>In case you have installed MSVC runtime in your system, it will be managed and updated via Windows update, and you don't need to copy these MSVC runtime DLLs.</p>
 
 <h2><a name="q3">How should I setup -b (bits per sample) option?</a></h2>
 <p>If you are encoding to AAC, there's no such concept of "bits per sample" in the same sense of PCM audio. Therefore, you don't need it (you can use it, but it's simply ignored).</p>
