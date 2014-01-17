@@ -1,4 +1,4 @@
-<p>Most of the tagging options such as --title or --artist would be self explanatory. However, qaac has two generic tagging options: --tag and --long-tag. These are powerful, generic but error prune. So, if you want to put just artist tag, use --artist.<p>
+<p>Most of the tagging options such as --title or --artist would be self explanatory. However, qaac has two generic tagging options: --tag and --long-tag. These are powerful, generic but error prune. So, if you just want to put an artist tag, use --artist instead of more generic --tag.<p>
 <h2>--tag option</h2>
 <pre>--tag &lt;fcc&gt;:&lt;value&gt;</pre>
 <p>writes iTunes defined tag specified by four-char-code. For details, read <a href="http://code.google.com/p/mp4v2/wiki/iTunesMetadata">mp4v2 document</a>. For example, the following:</p>
