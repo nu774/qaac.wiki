@@ -1,4 +1,4 @@
-<p>Tags present in the input file are basically copied to the output. You can additionally supply tags by tagging options. Tags that are given in the form of command line options take precedence over the ones in input. You can also use tagging options to prevent unwanted tags from being written to the output by specifying empty tag value like:<p>
+<p>Tags present in the input file are basically copied to the output. You can additionally supply tags by command line options. Tags that are given in the form of command line options take precedence over the ones in input. You can also use tagging options to prevent unwanted tags from being written to the output by specifying empty tag value like:<p>
 <pre>qaac --artist= foo.wv</pre>
 <p>In this case, artist tag is not written to the output even when it is present in foo.wv</p>
 <p>Most of the tagging options such as --title or --artist would be self explanatory. However, qaac has two generic tagging options: --tag and --long-tag. These are powerful, generic but error prune. So, if you just want to put an artist tag, use --artist instead of more generic --tag.<p>
