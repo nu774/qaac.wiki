@@ -1,5 +1,5 @@
 <pre>
-qaac 2.32
+qaac 2.34
 Usage: qaac [options] infiles....
 
 "-" as infile means stdin.
@@ -19,6 +19,16 @@ Main options:
 -q, --quality &lt;n>      AAC encoding Quality [0-2]
 --adts                 ADTS output (AAC only)
 -A, --alac             ALAC encoding mode
+--no-smart-padding     Don't apply smart padding for gapless playback.
+                       By default, beginning and ending of input is
+                       extrapolated to achieve smooth transition between
+                       songs. This option also works as a workaround for
+                       bug of CoreAudio HE-AAC encoder that stops encoding
+                       1 frame too early.
+                       Setting this option can lead to gapless playback
+                       issue especially on HE-AAC.
+                       However, resulting bitstream will be identical with
+                       iTunes only when this option is set.
 -d &lt;dirname>           Output directory. Default is current working dir.
 --check                Show library versions and exit.
 -D, --decode           Decode to a WAV file.
@@ -67,6 +77,11 @@ Main options:
                        the beginning (and also tweak iTunSMPB).
                        This option is mainly intended for resolving
                        A/V sync issue of video. 
+--num-priming &lt;n>      (Experimental). Set arbitrary number of priming
+                       samples in range from 0 to 2112 (default 2112).
+                       Applicable only for AAC LC.
+                       --num-priming=0 is the same as --no-delay.
+                       Doesn't work with --no-smart-padding.
 --gapless-mode &lt;n>     Encoder delay signaling for gapless playback.
                          0: iTunSMPB (default)
                          1: ISO standard (elst + sbgp + sgpd)
