@@ -66,10 +66,25 @@
 <p>As you can see, iTunes is only using either ABR or CVBR. If you want the same result as iTunes Plus, just use -v256 -q2 (-q2 is set by default, so actually -v256 is enough).</p>
 
 <h2>Encoder delay</h2>
-<p>Like other MDCT based lossy coders such as MP3, Vorbis or Opus, AAC has certain amount of encoder/decoder delay, and also padding at ending due to constantly sized frames. In other words, without proper handling on player/decoder side, a certain amount of silence is prepended/appended to the beginning/ending of the output. This of course is problematic when you want gapless playback, therefore a special tag named "iTunSMPB" is written into m4a container, in which amount of delay (and padding) is stored, and player uses them to achieve gapless playback.</p>
-<p>As long as you are just encoding music to m4a and listen to them with music players such as foobar2000 or iTunes, you don't have to care much about it. However, when you are working with video soundtrack, you can experience video/audio sync issue. For one thing, delay information can be lost on (re)multiplexing with video track, due to software implementation or container format limitation. For another, video player might not be supporting handling of audio encoder delay at all.</p>
-<p>The most simple option for dealing with video/audio sync issue is to use <tt>--no-delay</tt>, which (as the name implies) exactly eliminates the delay. However, note that it also means that certain amount of signals in the very beginning cannot be fully reconstructed correctly. Since video usually starts with silence, it will (usually) be safe. However, don't rely on / abuse this option too much.</p>
-<p>qaac also offers <tt>--gapless-mode</tt> option to control the way of writing delay/padding value in m4a container. Usually you should not touch it unless you know what you are doing. By default, qaac writes iTunSMPB tag, which is iTunes/iPod compatible, and the most widely supported way (at least by music players).</p>
+<p>Like other MDCT based lossy coders such as MP3, Vorbis or Opus, AAC has certain amount of encoder/decoder delay, and also padding at ending due to constantly sized frames. In other words, a certain amount of silence is prepended/appended to the beginning/ending of the output. qaac offers some options concerning the delay.</p>
+<dl>
+<dt>--num-priming
+<dd><p>Specifies number of priming samples (delay) from 0 to 2112, where 2112 is the default amount of delay. This option is only applicable to AAC LC. Smaller value means shorter delay.</p>
+<p>1024 or greater should be safe. In many cases, it seems that you can go as low as 576 (=448 + 128, where 448 is the number of borrowed samples from the previous frame for short block case, and 128 is the size of short block) and still be able to achieve perfect gapless playback. However, considering long block case and also the fact that faad (CLI frontend) discards first 1024 samples, setting smaller value than 1024 cannot be said to be always safe.</p>
+<p>When number of priming samples is X where X &lt; 576, decoder should not be able to reconstruct first 576 - X samples at least. Therefore, you should avoid it unless that portion of input is known to be silent.</p>
+</dd>
+<dt>--gapless-mode
+<dd><p>Specifies how to describe the amount of delay/padding in the M4A container.</p>
+<table>
+<tr><td>0(default)<td>iTunSMPB
+<tr><td>1<td>ISO standard
+<tr><td>2<td>Both
+</table>
+<p>iTunSMPB is a special tag describing amount of delay and padding, used by iTunes, Nero, and FhG encoders.</p>
+<p>ISO standard way instead uses MP4 boxes such as elst(Edit List), sbgp(Sample to Group), and sgpd(Sample Group Description).</p>
+<p>Basically, non-standard iTunSMPB is common among <b>music</b> players such as foobar2000 or rockbox. However, since it is written as a file global tag, it is not suited for multiplexing into MP4 files containing multiple tracks.
+</dd>
+</dl>
 
 <h2>Smart padding</h2>
 <p>Even with players capable of gapless playback, sometimes tiny glitches can be audible at the transition when cut-point is not digitally silent. From version 2.33, qaac will apply smarter padding by extrapolating beginning and ending of the input in order to minimize this possibility. The following images show how it works:</p>
