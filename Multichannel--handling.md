@@ -100,7 +100,7 @@
 <tr bgcolor="pink">
 <td>7.1ch rear*</td>
 <td>FL FR FC LF BL BR SL SR</td>
-<td>C Lc Rc L R Ls Rs LFE</td>
+<td>C L R Ls Rs Rls Rrs LFE</td>
 <td>LC, HE</td>
 </tr>
 <tr>
