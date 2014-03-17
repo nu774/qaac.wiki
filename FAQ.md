@@ -5,6 +5,7 @@
 <li><a href="#q4">How should I setup --rate option?</a>
 <li><a href="#q5">With Apple's afconvert command, I can configure quality (-q) 0-127. qaac allows only 0-2. Why?</a>
 <li><a href="#q6">Version number of CoreAudioToolbox is different from the one shown in the Windows file property.</a>
+<li><a href="#q7">Not getting bit identical result as iTunes/QuickTime</a>
 </ol>
 
 <h2><a name="q1">It doesn't work!</a></h2>
@@ -36,3 +37,9 @@
 <h2><a name="#q6">Version number of CoreAudioToolbox is different from the one shown in the Windows file property.</a></h2>
 <p>These Apple components are internationalized, and contains multiple resources for various locales. However, they have not been updated properly, so inconsistency in the version number under different locales is normal.</p>
 <p>While Windows will pick up the resource for the locale windows is currently working in, qaac will always pick the one for en-US locale (English/United States) to avoid this inconsistency. If you want to just see the version number, try <tt>qaac --check</tt>.</p>
+
+<h2><a name="#q7">Not getting bit identical result as iTunes/QuickTime pro</a></h2>
+<p>If you are confident that encoder setting such as encoding strategy / bitrate / quality is equivalent, then you have still two possibilities.</p>
+<ol>
+<li>Try --no-smart-padding. qaac by default applies smart padding by extrapolating the beginning/ending of the input, in order to avoid glitches between songs on gapless playback.
+<li>If you are using QuickTime pro, it is known to apply peak limiter, which qaac (and iTunes) doesn't. That has been discussed here: <a href="http://www.hydrogenaudio.org/forums/index.php?showtopic=78072&st=50&p=685237&#entry685237">http://www.hydrogenaudio.org/forums/index.php?showtopic=78072&st=50&p=685237&#entry685237</a>
