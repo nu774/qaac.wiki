@@ -42,6 +42,6 @@
 <p>If you are confident that encoder setting such as encoding strategy / bitrate / quality is equivalent, then you have still following possibilities.</p>
 <ol>
 <li>Try --no-smart-padding. qaac by default applies smart padding by extrapolating the beginning/ending of the input, in order to avoid glitches between songs on gapless playback.
-<li>If you are using QuickTime pro, it is known to apply peak limiter, which qaac (and iTunes) doesn't. That has been discussed here: <a href="http://www.hydrogenaudio.org/forums/index.php?showtopic=78072&st=50&p=685237&#entry685237">http://www.hydrogenaudio.org/forums/index.php?showtopic=78072&st=50&p=685237&#entry685237</a>
+<li>If you are using QuickTime pro, it is known to apply peak limiter, which qaac (and iTunes) doesn't. That has been discussed here: <a href="http://www.hydrogenaudio.org/forums/index.php?s=&showtopic=78072&view=findpost&p=685237">HA forum</a>
 <li>If you are using QuickTime pro, it does not read/write iTunSMPB to support gapless playback. Therefore, even if AAC bitstream is identical, you get zero-padded (longer) output from AAC files encoded by QuickTime when decoded by software capable of gapless playback (such as foobar2000 or iTunes). If you just want to bit-compare AAC bitstream, try demuxing it using ffmpeg or something.
 </ol>
