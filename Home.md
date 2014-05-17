@@ -15,7 +15,7 @@
 * [[Dynamic range compression]]
 * [[Tagging options]]
 * [[Chapters]]
-* [[Configuring auto generated filenames]]
+* [[Customizing file name generation]]
 
 ## refalac documentation
 
