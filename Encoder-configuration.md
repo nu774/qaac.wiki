@@ -69,7 +69,7 @@
 <p>Like other MDCT based lossy coders such as MP3, Vorbis or Opus, AAC has certain amount of encoder/decoder delay, and also padding at ending due to constantly sized frames. In other words, a certain amount of silence is prepended/appended to the beginning/ending of the output. qaac offers some options concerning the delay.</p>
 <dl>
 <dt>--num-priming
-<dd><p>Specifies number of priming samples (delay) from 0 to 2112, where 2112 is the default amount of delay. This option is only applicable to AAC LC. Smaller value means shorter delay.</p>
+<dd><p>Specifies number of priming samples (delay) from 0 to 2112, where 2112 is the default amount of delay of Apple AAC codec. This option is only applicable to AAC LC. Smaller value means shorter delay.</p>
 <p>1024 or greater should be safe. In many cases, it seems that you can go as low as 576 (=448 + 128, where 448 is the number of borrowed samples from the previous frame for short block case, and 128 is the size of short block) and still be able to achieve perfect gapless playback. However, considering long block case and also the fact that faad (CLI frontend) discards first 1024 samples, setting smaller value than 1024 cannot be said to be always safe.</p>
 <p>When number of priming samples is X where X &lt; 576, decoder should not be able to reconstruct first 576 - X samples at least. Therefore, you should avoid it unless that portion of input is known to be silent.</p>
 </dd>
