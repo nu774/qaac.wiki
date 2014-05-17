@@ -10,7 +10,7 @@
 <li><tt>${tag&amp;word}</tt> has a special meaning. If <i>tag</i> is present and it's value is not empty, it evaluates to <i>word</i>. Otherwise, it evaluates to <i>tag</i>'s value (i.e. empty string).
 You can think of this as operator &amp;&amp; (and) in programming languages. You can nest <tt>${}</tt> inside of <i>word</i>.
 </li>
-<li><tt>${tag|word}</tt> has a special meaning, too. If <i>tag</i> is not present or empty, it evaluates to <i>word</i>. Otherwise, it evaluates to <i>tag</i>'s value. You can think of this as operator || (or) in programming languages.
+<li><tt>${tag|word}</tt> has a special meaning, too. If <i>tag</i> is present and it's value is non-empty, it evaluates to tag's value. Otherwise, it evaluates to <i>word</i>. You can think of this as operator || (or) in programming languages. You can nest <tt>${}</tt> inside of <i>word</i>. For example, <tt>${albumartist|${artist}}</tt> evaluates to album artist if it is non empty, otherwise it evaluates to artist.
 </li>
 </ol>
 <p>Now I can explain the meaning of the default.</p>
