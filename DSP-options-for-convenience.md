@@ -8,6 +8,10 @@
 </li>
 <li>Gain adjustment (--gain)
 </li>
+<li>Dynamic range compressor (--drc)
+</li>
+<li>Limiter (--limiter)
+</li>
 <li>Channel reordering (--chanmap)
 </li>
 <li>Matrix mixer (--matrix-preset, --matrix-file)
@@ -16,11 +20,9 @@
 </li>
 <li>Quantization (-b, --bits-per-sample)
 </li>
-<li>Dynamic range compressor (--drc)
-</li>
 </ul>
 <p>--rate depends on libsoxr, and --lowpass, --matrix-preset, --matrix-file depend on libsoxconvolver.</p>
-<p>Note that --normalize, --gain, --matrix-preset, --matrix-file, --rate, --lowpass, --drc will convert internal sample format to float. In other words, only --chanmap and --delay preserves sample format of input. When you want to force output bit depth of WAV or ALAC, use -b.</p>
+<p>Note that --normalize, --gain, --limiter, --matrix-preset, --matrix-file, --rate, --lowpass, --drc will convert internal sample format to float. In other words, only --chanmap and --delay preserves sample format of input. When you want to force output bit depth of WAV or ALAC, use -b.</p>
 <p>Besides, channels are internally/automatically reordered. At first, channels are reordered to the Microsoft order (such as L C R to L R C). Before encoding to AAC/ALAC, it is reordered again to AAC order (such as C L R). Of course, this reordering works properly only when the input channel layout is known. If not known, qaac uses the default guess, and it's always Microsoft order. You can use --chanmap and --chanmask to let qaac know the channel layout.</p>
 <p>DSP chain is processed in the following order. As you can see, when matrix mixer and --chanmap is processed, channels are in Microsoft WAV order. You have to take it into account when you use these options.</p>
 <ol>
@@ -43,6 +45,8 @@
 <li>Normalization
 </li>
 <li>Gain adjustment
+</li>
+<li>Limiter
 </li>
 <li>Quantization
 </li>
