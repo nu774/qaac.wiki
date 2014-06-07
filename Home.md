@@ -7,6 +7,7 @@
 * [[Encoder configuration]]
 * [[About input format]]
 * [[About output format]]
+* [[Sample format or bit depth conversion, and limiter]]
 * [[General option handling rule]]
 * [[DSP options for convenience]]
 * [[Sample rate conversion]]
