@@ -1,4 +1,4 @@
-<pre>
+<font size=-1><pre>
 qaac 2.34
 Usage: qaac [options] infiles....
 
@@ -207,4 +207,4 @@ Tagging options:
                       Set long tag (iTunes custom metadata) with 
                       arbitrary key/value pair. Value is always stored as
                       UTF8 string.
-</pre>
+</pre></font>
