@@ -1,21 +1,23 @@
-<p>First of all, qaac is a 32bit Windows console application, and depends on Apple Application Support. Apple Application Support is not shipped as an independent package, but included in Apple products such as iTunes or  QuickTime. You need a version at least included in iTunes 10.5  or later. Usually, the latest one is recommended.</p>
-<p>To install qaac, just extract the archive qaac_x.xx.zip, and put qaac.exe and other DLLs in x86 directory to where you like. </p>
-<p>If you want to directly import FLAC, WavPack, TAK, or other formats supported via libsndfile, you have to obtain the original distribution.</p>
+<p>First of all, qaac is a console application for MS Windows, and depends on Apple Application Support. Apple Application Support is not shipped as an independent package, but included in Apple products such as iTunes or  QuickTime. You need a version at least included in iTunes 10.5  or later. Usually, the latest one is recommended.</p>
+<p>To install qaac, just extract the archive qaac_x.xx.zip. There included x86 folder that contains 32bit binaries and x64 folder that contains 64bit binaries. If you are running 32bit OS, you can use only 32bit binaries. Otherwise, you can use both of 32bit and 64bit binaries. Depending on your OS, copy binaries (exe and DLL) to where you like. </p>
+<p>If you want qaac to directly read FLAC, WavPack, TAK, or other formats supported via libsndfile, you have to additionally obtain the following libraries.</p>
 <dl>
 <dt>FLAC
 </dt>
-<dd>Download flac-1.2.1-devel-win.zip from <a href="http://sourceforge.net/projects/flac/files/flac-win/flac-1.2.1-win/">http://sourceforge.net/projects/flac/files/flac-win/flac-1.2.1-win/</a>. Install libFLAC.dll in the archive into the same directory with qaac.exe. Latest release (1.3.0) is also available, but official binary from xiph is not released. You can use binary from <a href="http://www.rarewares.org/lossless.php">rareware</a> instead.
+<dd>The latest libFLAC win32 binary doesn't seem like officially provided, but you can get them from <a href="http://www.rarewares.org/lossless.php">www.rarewares.org</a>. Download libFLAC v.1.3.1 for win32 or win64. Copy libFLAC_dynamic.dll in the archive to the same directory as qaac.<br>
+At least libFLAC 1.2.1 to 1.3.1 is compatible with qaac. Other than libFLAC_dynamic.dll, qaac recognizes libFLAC.dll and LibFLAC-8.dll.
 </dd>
 <dt>WavPack
 </dt>
-<dd>Download wavpackdll.zip from <a href="http://www.wavpack.com/downloads.html">http://www.wavpack.com/downloads.html</a>. Install wavpackdll.dll in the archive into the same directory with qaac.exe.
+<dd>Download wavpackdll.zip from <a href="http://www.wavpack.com/downloads.html">http://www.wavpack.com/downloads.html</a>. Install wavpackdll.dll in the archive into the same directory as qaac (You need DLL under x64 folder for qaac64.exe).
 </dd>
 <dt>TAK
 </dt>
-<dd>Download tak-x.x.x.zip from <a href="http://www.thbeck.de/Tak/Tak.html">http://www.thbeck.de/Tak/Tak.html</a>. Install tak_deco_lib.dll in the archive into the same directory with qaac.exe.
+<dd>Download tak-x.x.x.zip from <a href="http://www.thbeck.de/Tak/Tak.html">http://www.thbeck.de/Tak/Tak.html</a>. Install tak_deco_lib.dll in the archive into the same directory with qaac.<br>
+Note that this is for 32bit only.
 </dd>
 <dt>libsndfile
 </dt>
-<dd>Download libsndfile-1.0.xx-w32-setup.exe from <a href="http://www.mega-nerd.com/libsndfile/">http://www.mega-nerd.com/libsndfile/</a>. Run installer, and copy libsndfile-1.dll from Program Files (x86)/Mega-Nerd/libsndfile (default install directory for x64 environment, it may be different with your installation).
+<dd>Download libsndfile installer (w32 and/or w64, depending on your needs) from <a href="http://www.mega-nerd.com/libsndfile/">http://www.mega-nerd.com/libsndfile/</a>. Run installer, and copy libsndfile-1.dll from Program Files/Mega-Nerd/libsndfile.
 </dd>
 </dl>
