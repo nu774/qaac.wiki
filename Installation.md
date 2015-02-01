@@ -1,4 +1,4 @@
-<p>First of all, qaac is a 32bit Windows console application, and depends on Apple Application Support. Apple Application Support is not shipped as an independent package, but included in Apple products such as iTunes, QuickTime, or Safari. You need a version at least included in iTunes 10.5  or later. Usually, the latest one is recommended.</p>
+<p>First of all, qaac is a 32bit Windows console application, and depends on Apple Application Support. Apple Application Support is not shipped as an independent package, but included in Apple products such as iTunes or  QuickTime. You need a version at least included in iTunes 10.5  or later. Usually, the latest one is recommended.</p>
 <p>To install qaac, just extract the archive qaac_x.xx.zip, and put qaac.exe and other DLLs in x86 directory to where you like. </p>
 <p>If you want to directly import FLAC, WavPack, TAK, or other formats supported via libsndfile, you have to obtain the original distribution.</p>
 <dl>
