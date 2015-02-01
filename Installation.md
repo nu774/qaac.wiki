@@ -5,11 +5,11 @@
 <dt>FLAC
 </dt>
 <dd>The latest libFLAC win32 binary doesn't seem like officially provided, but you can get them from <a href="http://www.rarewares.org/lossless.php">www.rarewares.org</a>. Download libFLAC v.1.3.1 for win32 or win64. Copy libFLAC_dynamic.dll in the archive to the same directory as qaac.<br>
-At least libFLAC 1.2.1 to 1.3.1 is compatible with qaac. Other than libFLAC_dynamic.dll, qaac recognizes libFLAC.dll and LibFLAC-8.dll.
+Note: At least libFLAC 1.2.1 to 1.3.1 is compatible with qaac. qaac searches and tries to load libFLAC by the following names: libFLAC_dynamic.dll, libFLAC.dll and LibFLAC-8.dll.
 </dd>
 <dt>WavPack
 </dt>
-<dd>Download wavpackdll.zip from <a href="http://www.wavpack.com/downloads.html">http://www.wavpack.com/downloads.html</a>. Install wavpackdll.dll in the archive into the same directory as qaac (You need DLL under x64 folder for qaac64.exe).
+<dd>Download wavpackdll.zip from <a href="http://www.wavpack.com/downloads.html">http://www.wavpack.com/downloads.html</a>. Install wavpackdll.dll in the archive into the same directory as qaac (You need DLL under x64 folder for qaac64.exe). Other than wavpackdll.dll, qaac also recognizes libwavpack-1.dll.
 </dd>
 <dt>TAK
 </dt>
