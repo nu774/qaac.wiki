@@ -28,7 +28,7 @@
 <tr><td>0<td>9<td>18<td>27<td>36<td>45<td>54<td>63<td>73<td>82<td>91<td>100<td>109<td>118<td>127
 </table>
 <p>You can see this "actual quality value" written in the tool tag (in case of M4A output).</p>
-<p>63 might be a good place to start with. Since it's positioned at mid center, you might take it as "mid quality". However, it's typical bitrate for redbook format is around 128kbps or so, which is usually considered to be good for AAC (remember iTunes music store has been using 128kbps ABR, before iTunes plus has come out). Of course, noboby but you can decide which setting is appropriate for you. Decide by yourself using your ears.</p>
+<p>63 might be a good place to start with. Since it's positioned at mid center, you might take it as "mid quality". However, its typical bitrate for redbook format is around 128kbps or so, which is usually considered to be good for AAC (remember iTunes music store has been using 128kbps ABR, before iTunes plus has come out). Of course, noboby but you can decide which setting is appropriate for you. Decide by yourself using your ears.</p>
 
 <h2>Available bitrate</h2>
 <p>Available bitrate value for CVBR/ABR/CBR varies with number of channels, sample rate, and SBR option. You can see available combinations of channel layout, sample rate, and bitrate by the following command:</p>
