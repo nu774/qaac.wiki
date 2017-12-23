@@ -41,21 +41,57 @@
 </dl>
 <p>By default, without options, qaac assumes 2ch, 44100Hz, Signed, 16bit, Little endian.</p>
 
+
 <h2>GUI front-end examples</h2>
-<p>You just only have to know how to specify input and output filename for each front-end. Other things are the same with direct command-line usage.</p>
+
+<p>You only have to know how to specify input and output filename for each front-end. Other things are the same with direct command-line usage.</p>
+
 <h3>foobar2000</h3>
 <dl>
-<dt>AAC LC, TVBR 72<dd><pre>-V72 -o %d -</pre>
-<dt>AAC LC, iTunesPlus<dd><pre>-v256 -o %d -</pre>
-<dt><td>HE-AAC, CVBR 64<dd><pre>--he -v64 -o %d -</pre>
-<dt><td>ALAC<td><dd><pre>-A -o %d -</pre>
+	<dt>AAC LC, TVBR 72</dt>
+		<dd><pre>-V72 -o %d -</pre></dd>
+	<dt>AAC LC, iTunesPlus</dt>
+		<dd><pre>-v256 -o %d -</pre></dd>
+	<dt><td>HE-AAC, CVBR 64</dt>
+		<dd><pre>--he -v64 -o %d -</pre></dd>
+	<dt><td>ALAC<td></dt>
+		<dd><pre>-A -o %d -</pre></dd>
 </dl>
+
 <p>%d is foobar2000's placeholder for output file name. Absence of %s (placeholder for input file name) implies that fb2k will feed input to encoder via pipe instead of temporary file, and "-" directs qaac to read from stdin, which is connected to the pipe.</p>
 <p>Since qaac accepts high bit depth sample formats like int32/float32/float64, You can set "Highest BPS supported" to 32.</p>
-<p>You might want to optionally add --no-optimize option. --no-optimize directs qaac not to optimize the MP4 container file after encoding. Optimizing is a bit time consuming process for very large files, and it's needless because foobar2000 will also touch encoded file after encoding has finished, to write it's own tags or something.
-</p>
+<p>You might want to optionally add --no-optimize option. --no-optimize directs qaac not to optimize the MP4 container file after encoding. Optimizing is a bit time consuming process for very large files, and it's needless because foobar2000 will also touch encoded file after encoding has finished, to write it's own tags or something.</p>
+
 <p>If you have folder.jpg (or something) in your encoding <strong>destination folder</strong>, and want to embed it to the result, use the setting like following:</p>
 <pre>-V 127 --artwork folder.jpg -o %d -</pre>
+
+<h3>MusicBee</h3>
+<p>Replace the default neroaac encoder options with qaac options that mimic iTunes encoding. (<i>Edit Preferences->File Converters</i>)</p>
+<p><i>Encoder location</i> should point to qaac.exe or qaac64.exe for both AAC and ALAC.</p>
+
+<h4><u>AAC</u></h4>
+<dl>
+	<dt>Small file size:</dt>
+		<dd><pre>-a 96 -q 1 -o [outputfile] -</pre><dd>
+	<dt>Standard quality: (iTunes High Quality)</dt>
+		<dd><pre>-a 128 -q 1 -o [outputfile] -</pre></dd>
+	<dt>High quality: (iTunes Plus)</dt>
+		<dd><pre>-v 256 -q 2 -o [outputfile] -</pre></dd>
+	<dt>Maximum Quality:</dt>
+		<dd><pre>-v 0 -q 2 -o [outputfile] -</pre></dt>
+</dl>
+
+<h4><u>ALAC</u></h4>
+<dl>
+	<dt>Max compression:</dt>
+		<dd><pre>-A -o [outputfile] -</pre></dd>
+	<dt>Std. compression:</dt>
+		<dd><pre>-A -o [outputfile] -</pre></dd>
+</dl>
+
+<p>Similar to foobar2000's %d, MusicBee denotes its output file with [outputfile].  
+
+
 <h3>Exact Audio Copy</h3>
 <p>Guide on HA wiki: <a href="http://wiki.hydrogenaudio.org/index.php?title=EAC_and_QAAC#General_Configuration_for_Encode_ALAC">http://wiki.hydrogenaudio.org/index.php?title=EAC_and_QAAC#General_Configuration_for_Encode_ALAC</a> (Note that you need additional <tt>-A</tt> in the command line option for qaac + ALAC).</p>
-<p>Doc written by Eyolv André Øverland (in docx format): <a href="https://sites.google.com/site/qaacpage/usage/EACQAAC.zip?attredirects=0">EACQAAC.zip</a> </p>
+
