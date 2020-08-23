@@ -1,5 +1,5 @@
 <pre>
-qaac 2.59
+qaac 2.69
 Usage: qaac [options] infiles....
 
 "-" as infile means stdin.
@@ -70,6 +70,8 @@ Main options:
                        You specify either in seconds(hh:mm:ss.sss..form) or
                        number of samples followed by 's' or
                        cuesheet frames(mm:ss:ff form) followed by 'f'.
+                       When negative value is given, instead of trimming,
+                       specified amount of silence is prepended.
                        Example:
                          --start 4010160s : start at 4010160 samples
                          --start 1:30:70f : same as above, in cuepoint
@@ -77,11 +79,9 @@ Main options:
 --end <[[hh:]mm:]ss[.ss..]|<n>s|<mm:ss:ff>f>
                        Specify end point of the input (exclusive).
 --delay <[[hh:]mm:]ss[.ss..]|<n>s|<mm:ss:ff>f>
-                       Specify amount of delay.
-                       When positive value is given, silence is prepended
-                       at the begining to achieve specified amount of delay.
-                       When negative value is given, specified length is
-                       dropped from the beginning.
+                       Same as --start, with the sign reversed.
+                       Positive value will prepend silence.
+                       (This option exists due to historical reason)
 --no-delay             Compensate encoder delay by prepending 960 samples
                        of scilence, then trimming 3 AAC frames from
                        the beginning (and also tweak iTunSMPB).
@@ -163,20 +163,14 @@ Options for Raw PCM input only:
 
 Options for CoreAudio sample rate converter:
 --native-resampler[=line|norm|bats,n]
-                       Arguments are optional.
-                       Without argument, codec default SRC is used.
-                       With argument, dedicated AudioConverter is used for
-                       sample rate conversion.
-                       '--native-resampler' and arguments must be delimited
-                       by a '=' (space is not usable here).
-                       Arguments must be delimited by a ','(comma).
-                       First argument is sample rate converter complexity,
-                       and one of line, norm, bats.
+                       Arguments followed by '=' are optional.
+                       First argument before comma is complexity from
+                       one of the following:
                          line: linear (worst, don't use this)
                          norm: normal
-                         bats: mastering (best, but quite sloooow)
-                       Second argument is sample rate converter quality,
-                       which is an integer between 0-127.
+                         bats: mastering (best, default)
+                       Second argument after comma is integer quality
+                       between 0-127 (default 0).
                        Example:
                          --native-resampler
                          --native-resampler=norm,96
