@@ -1,4 +1,4 @@
-## qaac documantation
+## qaac documentation
 
 * [[FAQ]]
 * [[Installation]]
