@@ -8,7 +8,7 @@
 </dd>
 <dt>WavPack
 </dt>
-<dd>Download wavpack-x.x.x-dll.zip from <a href="http://www.wavpack.com/downloads.html">www.wavpack.com/downloads.html</a> (look for "WavPack DLL"). Extract wavpackdll.dll from the archive into the same directory as qaac (use the DLL within the x64 folder for qaac64.exe). Other than wavpackdll.dll, qaac also recognizes libwavpack-1.dll.
+<dd>Download wavpack-x.x.x-dll.zip from <a href="https://github.com/dbry/WavPack/releases">https://github.com/dbry/WavPack/releases</a>. Extract wavpackdll.dll from the archive into the same directory as qaac (use the DLL within the x64 folder for qaac64.exe). In addition to wavpackdll.dll, qaac also recognizes libwavpack-1.dll.
 </dd>
 <dt>TAK
 </dt>
@@ -17,6 +17,6 @@ Note that this is for 32bit qaac only.
 </dd>
 <dt>libsndfile
 </dt>
-<dd>Download the libsndfile installer (w32 and/or w64, depending on your needs) from <a href="http://www.mega-nerd.com/libsndfile/">www.mega-nerd.com/libsndfile/</a>. Run the installer and then copy libsndfile-1.dll from Program Files/Mega-Nerd/libsndfile into the same directory as qaac.
+<dd>Download libsndfile-x.x.xx-win32.zip or libsndfile-x.x.xx-win64.zip from <a href="https://github.com/libsndfile/libsndfile/releases">https://github.com/libsndfile/libsndfile/releases</a>. Extract sndfile.dll from the archive into the same directory as qaac. In addition to sndfile.dll, qaac also recognizes libsndfile.dll and libsndfile-1.dll.
 </dd>
 </dl>
