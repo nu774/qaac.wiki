@@ -4,7 +4,7 @@
 <dl>
 <dt>FLAC
 </dt>
-<dd>libFLAC binaries can be downloaded from <a href="https://www.rarewares.org/lossless.php">www.rarewares.org</a>. libFLAC version 1.2.1 and greater are compatible with qaac; the win64 bundle should be used with qaac64 and the win32 bundle should be used with qaac. Extract libFLAC_dynamic.dll from the archive into the same directory as qaac. qaac will look for libFLAC with any of the following names: libFLAC_dynamic.dll, libFLAC.dll, or LibFLAC-8.dll.
+<dd>libFLAC binaries can be downloaded from <a href="https://github.com/xiph/flac/releases">https://github.com/xiph/flac/releases</a>. libFLAC version 1.2.1 and greater are compatible with qaac; the win64 bundle should be used with qaac64 and the win32 bundle should be used with qaac. Extract libFLAC.dll from the archive into the same directory as qaac. qaac will look for libFLAC with any of the following names: libFLAC_dynamic.dll, libFLAC.dll, or LibFLAC-8.dll.
 </dd>
 <dt>WavPack
 </dt>
