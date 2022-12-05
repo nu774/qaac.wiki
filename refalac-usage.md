@@ -1,8 +1,10 @@
-<p>refalac is a win32 command line ALAC encoder/decoder based on <a href="http://alac.macosforge.org/">open source reference implementation by Apple</a>.</p>
-<p>refalac shares much of codes and functionalities with qaac. Therefore, it is packed in the same archive with qaac. However, refalac doesn't require QuickTime or other Apple components. Under x64 environment, you can use refalac64.exe in the zip archive. It's a bit faster than 32bit version.</p>
-<p>refalac64 needs 64bit version of libFLAC.dll, wavpackdll.dll, and libsndfile-1.dll (if you want to feed these files directly). However, since TAK is 32bit only, it's not supported by refalac64.</p>
-<p>refalac works very similar as qaac -A. However, since refalac works on ALAC only, refalac doesn't provide codec specifier option such as -A, -V, -v, -c, -a, --he. You can use "-D" for decoding to WAV.</p>
-<p>While Apple's reference implementation uses CAF format, refalac uses m4a container.</p>
+<p>refalac is a win32 command line ALAC encoder/decoder based on <a href="http://alac.macosforge.org/">open source reference implementation by Apple</a>. Under x64 environment, you can use refalac64.exe in the zip archive. It's a bit faster than 32bit version.</p>
+
+<p>refalac shares much of codes and functionalities with qaac and works very similar to qaac -A.  Therefore, it is packed in the same archive with qaac, but refalac doesn't require QuickTime or other Apple components. Furthermore, as refalac works on ALAC only, refalac doesn't provide or require codec specifier option such as -A, -V, -v, -c, -a, --he. You can use "-D" for decoding to WAV.</p>
+
+<p>refalac can decode and convert from several other file types, if you copy the appropriate DLL file (libFLAC.dll / wavpackdll.dll / tak_deco_lib.dll / libsndfile-1.dll) into the same folder as refalac.exe; for refalac64 you need the 64bit version of the DLL.  refalac handles embedded cuesheets, or can be fed a .cue file.</p>
+
+<p>While Apple's reference implementation uses CAF format, refalac uses m4a container by default.  Use --caf to output CAF.</p>
 
 <h2>Missing features compared to qaac (other than options for AAC encoding)</h2>
 <ul>
