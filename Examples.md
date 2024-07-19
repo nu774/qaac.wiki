@@ -89,9 +89,12 @@
 		<dd><pre>-A -o [outputfile] -</pre></dd>
 </dl>
 
-<p>Similar to foobar2000's %d, MusicBee denotes its output file with [outputfile].  
+<p>Similar to foobar2000's %d, MusicBee denotes its output file with [outputfile]. </p> 
 
 
 <h3>Exact Audio Copy</h3>
-<p>Guide on HA wiki: <a href="http://wiki.hydrogenaudio.org/index.php?title=EAC_and_QAAC#General_Configuration_for_Encode_ALAC">http://wiki.hydrogenaudio.org/index.php?title=EAC_and_QAAC#General_Configuration_for_Encode_ALAC</a> (Note that you need additional <tt>-A</tt> in the command line option for qaac + ALAC).</p>
+<h4><u>AAC</u></h4>
+<p>Guide on HA wiki: <a href="https://wiki.hydrogenaud.io/index.php?title=EAC_and_AAC_(qaac)">EAC_and_AAC_(qaac)</a></p>
 
+<h4><u>ALAC</u></h4>
+<p>Guide on HA wiki: <a href="https://wiki.hydrogenaud.io/index.php?title=EAC_and_ALAC_(qaac)">EAC_and_ALAC_(qaac)</a></p>
