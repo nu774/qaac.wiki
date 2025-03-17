@@ -2,6 +2,10 @@
 <p>To install qaac, extract archive qaac_x.xx.zip. The x86 folder contains 32bit binaries and the x64 folder contains 64bit binaries. If you are running a 32bit OS, you can use only the 32bit binaries. Otherwise, you can use either the 32bit or 64bit binaries. Depending on your OS, copy the binaries (exe and DLL) where you like.</p>
 <p>If you want qaac to directly read FLAC, WavPack, TAK, or other formats supported via libsndfile, you need to additionally obtain the following libraries.</p>
 <dl>
+<dt>iTunes
+</dt>
+<dd>Download iTunes64Setup.exe or iTunesSetup.exe from <a href="http://www.apple.com/itunes/download/">http://www.apple.com/itunes/download/</a>.
+</dd>
 <dt>FLAC
 </dt>
 <dd>libFLAC binaries can be downloaded from <a href="https://github.com/xiph/flac/releases">https://github.com/xiph/flac/releases</a>. libFLAC version 1.2.1 and greater are compatible with qaac; the win64 bundle should be used with qaac64 and the win32 bundle should be used with qaac. Extract libFLAC.dll from the archive into the same directory as qaac. qaac will look for libFLAC with any of the following names: libFLAC_dynamic.dll, libFLAC.dll, or LibFLAC-8.dll.
