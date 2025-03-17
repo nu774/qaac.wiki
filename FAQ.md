@@ -34,11 +34,11 @@
 <p>However, AAC codec only supports 3 actually functional quality steps (32, 64, and 96), and 0-127 are simply rounded to these values. -q [0-2] of qaac is mapped to 32, 64, or 96, and written into tool tag.</p>
 <p>Maybe I should have changed interface of qaac to directly use these actual values. 0-2 has been used just for historical reason. It was more natural way when qaac was based on QuickTime.</p>
 
-<h2><a name="#q6">Version number of CoreAudioToolbox is different from the one shown in the Windows file property.</a></h2>
+<h2><a name="q6">Version number of CoreAudioToolbox is different from the one shown in the Windows file property.</a></h2>
 <p>These Apple components are internationalized, and contains multiple resources for various locales. However, they have not been updated properly, so inconsistency in the version number under different locales is normal.</p>
 <p>While Windows will pick up the resource for the locale windows is currently working in, qaac will always pick the one for en-US locale (English/United States) to avoid this inconsistency. If you want to just see the version number, try <tt>qaac --check</tt>.</p>
 
-<h2><a name="#q7">Not getting bit identical result as iTunes/QuickTime pro</a></h2>
+<h2><a name="q7">Not getting bit identical result as iTunes/QuickTime pro</a></h2>
 <p>If you are confident that encoder setting such as encoding strategy / bitrate / quality is equivalent, then you have still following possibilities.</p>
 <ol>
 <li>Try --no-smart-padding. qaac by default applies smart padding by extrapolating the beginning/ending of the input, in order to avoid glitches between songs on gapless playback.
