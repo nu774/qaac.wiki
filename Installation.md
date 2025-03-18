@@ -4,7 +4,7 @@
 <dl>
 <dt>iTunes
 </dt>
-<dd>Download iTunes64Setup.exe or iTunesSetup.exe from <a href="http://www.apple.com/itunes/download/">http://www.apple.com/itunes/download/</a>.
+<dd>Download iTunes64Setup.exe or iTunesSetup.exe from <a href="http://www.apple.com/itunes/download/">http://www.apple.com/itunes/download/</a>. <br>NOTE: do not download the Microsoft Store versions as they will not work with qaac. Use 'other versions' linked on that page.
 </dd>
 <dt>FLAC
 </dt>
