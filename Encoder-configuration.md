@@ -12,7 +12,16 @@
 <tr><td>Peak scanning<td>--peak
 </table>
 <p>The last two are exceptional in a sense that they don't output to a file.</p>
-<p>AAC output mode options take integer value (option argument) to specify bitrate or quality. <tt>--tvbr</tt> takes quality value between 0 to 127 (bigger result in better quality, larger file size). Others take bitrate in kbps. For example, <tt>-a 128</tt> means ABR 128kbps. When you don't specify output mode at all, <tt>--tvbr 91</tt> is chosen as default configuration.</p>
+<p>Since 3.00, the following keys are available on playback:</p>
+<table>
+<tr><td>q, Esc<td>quit
+<tr><td>p, space<td>pause
+<tr><td>left, right<td>seek
+<tr><td>Home<td>beginning of the track
+<tr><td>End, Page Down<td>next track
+<tr><td>Page Up<td>previous track
+</table>
+<p>AAC output mode options take integer value (option argument) to specify bitrate or quality. <tt>--tvbr</tt> takes quality value between 0 to 127 (bigger result in better quality, larger file size). Others take bitrate in kbps. For example, <tt>-a 128</tt> means ABR 128kbps. When you don't specify output mode at all, <tt>--tvbr 90</tt> (rounded to 91, as described below) is chosen as default configuration.</p>
 <p>For CBR, ABR, and CVBR, bitrate less than 8 is taken as <strong>bits per sample</strong>. Bitrate is calculated as the following:</p>
 <blockquote>bitrate = bits per sample * number of channels(excluding LFE) * sample rate</blockquote>
 <p>For example, --cvbr 1.5 is equivalent for --cvbr 144 in case of 48kHz, 2ch.</p>
@@ -33,7 +42,7 @@
 <h2>Available bitrate</h2>
 <p>Available bitrate value for CVBR/ABR/CBR varies with number of channels, sample rate, and SBR option. You can see available combinations of channel layout, sample rate, and bitrate by the following command:</p>
 <pre>qaac --formats</pre>
-<p>0 as bitrate means "highest bitrate available". Therefore, <tt>--CVBR 0</tt> is same as <tt>--CVBR 320</tt> for 2ch, 44.1kHz input.</p>
+<p>0 as bitrate means "highest bitrate available". Therefore, <tt>--cvbr 0</tt> is same as <tt>--cvbr 320</tt> for 2ch, 44.1kHz input.</p>
 
 <h2>Relation to iTunes encoder setting</h2>
 <p>Just for your information, the following is the iTunes import setting, and it's equivalence for qaac (at 2011/10/11, iTunes 10.4.1).</p>

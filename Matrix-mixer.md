@@ -9,6 +9,7 @@
 <li><tt>(path to qaac directory)\matrix\foo.txt</tt>
 </li>
 </ol>
+<p>On Linux and macOS, they are <tt>~/.qaac/matrix/foo.txt</tt>, <tt>$XDG_CONFIG_HOME/qaac/matrix/foo.txt</tt> (<tt>~/.config/qaac/matrix/foo.txt</tt> if it is not set), and <tt>matrix/foo.txt</tt> in the directory of the executable.</p>
 <p>The file format is very simple, and is like the following:</p>
 <pre>1 0 0.7071
 0 1 0.7071

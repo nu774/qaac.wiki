@@ -6,6 +6,7 @@
 <li><a href="#q5">With Apple's afconvert command, I can configure quality (-q) 0-127. qaac allows only 0-2. Why?</a>
 <li><a href="#q6">Version number of CoreAudioToolbox is different from the one shown in the Windows file property.</a>
 <li><a href="#q7">Not getting bit identical result as iTunes/QuickTime</a>
+<li><a href="#q8">I hear glitches in CBR mode</a>
 </ol>
 
 <h2><a name="q1">It doesn't work!</a></h2>
@@ -19,8 +20,7 @@
 <h2><a name="q2">What are these x86 and x64 folders? How should I install them?</a></h2>
 <p>Binaries (dll and exe) inside of x86 are 32bit binaries, and available on both 32bit / 64bit windows.</p>
 <p>Binaries inside of x64 are 64bit binaries, and available only on 64bit windows only.</p>
-<p>Generally speaking, 64bit exe can only load 64bit dll, and vice versa. Note that MSVC runtime dll(msvcr120.dll and msvcp120.dll) share the same name between 32bit and 64bit version. Although they share the same name they are different, and required by different binaries. Therefore, you cannot overwrite/mix them into the same directory. When both of 32bit and 64bit dll with the same name are placed in some different directories in the PATH, correct one will be picked up by the OS loader.</p>
-<p>In case you have installed MSVC runtime in your system, it will be managed and updated via Windows update, and you don't need to copy these MSVC runtime DLLs.</p>
+<p>Generally speaking, 64bit exe can only load 64bit dll, and vice versa. Therefore, optional DLLs such as libFLAC.dll have to match the exe you are using.</p>
 
 <h2><a name="q3">How should I setup -b (bits per sample) option?</a></h2>
 <p>If you are encoding to AAC, there's no such concept of "bits per sample" in the same sense of PCM audio. Therefore, you don't need it (you can use it, but it's simply ignored).</p>
@@ -45,3 +45,6 @@
 <li>If you are using QuickTime pro, it is known to apply peak limiter, which qaac (and iTunes) doesn't. That has been discussed here: <a href="http://www.hydrogenaudio.org/forums/index.php?s=&showtopic=78072&view=findpost&p=685237">HA forum</a>
 <li>If you are using QuickTime pro, it does not read/write iTunSMPB to support gapless playback. Therefore, even if AAC bitstream is identical, you get zero-padded (longer) output from AAC files encoded by QuickTime when decoded by software capable of gapless playback (such as foobar2000 or iTunes). If you just want to bit-compare AAC bitstream, try demuxing it using ffmpeg or something.
 </ol>
+
+<h2><a name="q8">I hear glitches in CBR mode</a></h2>
+<p>CoreAudioToolbox 7.9.8.x or greater (up to 7.10.9.0, the latest version as of December 2024) can produce glitches in AAC <b>CBR</b> mode. Other modes are not affected, so use TVBR, CVBR or ABR instead. See <a href="https://github.com/nu774/qaac#readme">README</a> for details.</p>

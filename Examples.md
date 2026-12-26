@@ -2,7 +2,7 @@
 
 <h3>AAC encoding</h3>
 <pre>qaac foo.wav</pre>
-<p>will generate foo.m4a in the current directory. AAC encoder is selected by default, and TVBR 90, quality 2(highest) is chosen.</p>
+<p>will generate foo.m4a in the current directory. AAC encoder is selected by default, and TVBR 90 (rounded to 91), quality 2(highest) is chosen.</p>
 <p>If you want to change TVBR quality, specify -V 127 or something.</p>
 <p>When --adts option is given, qaac generates an ADTS (so-called "raw") output with .aac extension, instead of m4a. You can feed ADTS output to stdout like the following:</p>
 <pre>qaac --adts -V63 -o- foo.flac | whatever_program</pre>
@@ -60,8 +60,6 @@
 
 <p>%d is foobar2000's placeholder for output file name. Absence of %s (placeholder for input file name) implies that fb2k will feed input to encoder via pipe instead of temporary file, and "-" directs qaac to read from stdin, which is connected to the pipe.</p>
 <p>Since qaac accepts high bit depth sample formats like int32/float32/float64, You can set "Highest BPS supported" to 32.</p>
-<p>You might want to optionally add --no-optimize option. --no-optimize directs qaac not to optimize the MP4 container file after encoding. Optimizing is a bit time consuming process for very large files, and it's needless because foobar2000 will also touch encoded file after encoding has finished, to write it's own tags or something.</p>
-
 <p>If you have folder.jpg (or something) in your encoding <strong>destination folder</strong>, and want to embed it to the result, use the setting like following:</p>
 <pre>-V 127 --artwork folder.jpg -o %d -</pre>
 
